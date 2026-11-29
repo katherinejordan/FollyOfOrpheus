@@ -30,6 +30,7 @@ public class InputReader : ScriptableObject, IInputReader, IPlayerActions, IUIAc
     public Vector2 LookInput { get; private set; }
 
     public event UnityAction AttackPressed = delegate { };
+    public event UnityAction AttackReleased = delegate { };
     public event UnityAction PausePressed = delegate { };
 
     public PlayerInputActions inputActions;
@@ -105,6 +106,7 @@ public class InputReader : ScriptableObject, IInputReader, IPlayerActions, IUIAc
     public void OnAttack(InputAction.CallbackContext context)
     {
         if (context.performed) AttackPressed.Invoke();
+        else if (context.canceled) AttackReleased.Invoke();
     }
 
     public void OnCrouch(InputAction.CallbackContext context) { }

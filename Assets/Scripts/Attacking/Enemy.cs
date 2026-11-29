@@ -8,6 +8,23 @@ public abstract class Enemy : MonoBehaviour, IAttackable
     [SerializeField] protected GameObject attackIndicator;
     [SerializeField] protected AttackDirection attackableDirection;
 
+    [Header("Required Attack")]
+    [SerializeField] protected bool requireDirection = true;
+    [SerializeField] protected bool randomDirection = true;
+    [SerializeField, Range(0f, 1f)] protected float stabChance = 0.2f;
+    [SerializeField] protected float airHeight = 2.4f;
+    [SerializeField] protected LayerMask trackLayer = 1 << 7;
+
+    [Header("Death")]
+    [SerializeField] protected float deathDuration = 0.6f;
+
+    [Header("Direction Indicator")]
+    [SerializeField] protected Renderer indicatorRenderer;
+    [SerializeField] protected Color particleColor = new Color(1f, 0.8f, 0.3f, 0.9f);
+
+    private SlashIndicator particleIndicator;
+    public AttackDirection RequiredDirection => attackableDirection;
+
     [Header("Speed Gain")]
     [SerializeField] protected float baseSpeedGain;
     [SerializeField] protected float maxDistance;
@@ -20,6 +37,47 @@ public abstract class Enemy : MonoBehaviour, IAttackable
     private void Awake()
     {
         animator = GetComponent<Animator>();
+
+        if (randomDirection)
+        {
+            attackableDirection = IsInAir() ? AttackDirection.VERTICAL : RandomDirection();
+            // The authored marker would now show the wrong direction.
+            if (attackIndicator != null) attackIndicator.SetActive(false);
+        }
+        SetupIndicator();
+    }
+
+    private AttackDirection RandomDirection()
+    {
+        if (UnityEngine.Random.value < stabChance) return AttackDirection.DIRECT;
+        return (AttackDirection)UnityEngine.Random.Range((int)AttackDirection.HORIZONTAL, (int)AttackDirection.DIAGONAL_DOWN_RIGHT + 1);
+    }
+
+    private bool IsInAir()
+    {
+        Renderer body = GetComponentInChildren<Renderer>();
+        Vector3 from = body != null ? body.bounds.center : transform.position;
+        if (Physics.Raycast(from, Vector3.down, out RaycastHit hit, 50f, trackLayer, QueryTriggerInteraction.Ignore))
+            return from.y - hit.point.y > airHeight;
+        return false;
+    }
+
+    private void SetupIndicator()
+    {
+        Renderer target = indicatorRenderer != null ? indicatorRenderer : FindBodyRenderer();
+        if (target == null) return;
+        particleIndicator = SlashIndicator.Create(transform, target, Vector2FromAttackDirection(attackableDirection), particleColor);
+    }
+
+    private Renderer FindBodyRenderer()
+    {
+        Renderer firstMesh = null;
+        foreach (Renderer candidate in GetComponentsInChildren<Renderer>(true))
+        {
+            if (candidate.name.IndexOf("Body", StringComparison.OrdinalIgnoreCase) >= 0) return candidate;
+            if (firstMesh == null && (candidate is SkinnedMeshRenderer || candidate is MeshRenderer)) firstMesh = candidate;
+        }
+        return firstMesh;
     }
 
     private IBoostable player;
@@ -27,12 +85,7 @@ public abstract class Enemy : MonoBehaviour, IAttackable
     {
 
         AttackDirection aDir = AttackDirectionFromVector2(dir);
-
-        // if (aDir == attackableDirection)
-        // {
-        //     player = boostable;
-        //     AttackInternal(aDir, pos);
-        // }
+        if (requireDirection && aDir != attackableDirection) return;
 
         player = boostable;
         AttackInternal(aDir, pos);
@@ -58,8 +111,11 @@ public abstract class Enemy : MonoBehaviour, IAttackable
     protected virtual void Die()
     {
         animator.SetBool("Dying", true);
+        if (particleIndicator != null) particleIndicator.Burst();
         AudioManager.Instance?.Play(deathsound);
-        Destroy(gameObject, .2f);
+        // Stays around for the death animation, so stop it being hit again meanwhile.
+        foreach (Collider c in GetComponentsInChildren<Collider>()) c.enabled = false;
+        Destroy(gameObject, deathDuration);
     }
 
     public static AttackDirection AttackDirectionFromVector2(Vector2 vector)

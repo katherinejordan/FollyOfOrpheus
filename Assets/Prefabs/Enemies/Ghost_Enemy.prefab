@@ -864,7 +864,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 0.5
+  m_Radius: 0.75
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &2697458902026040968
 MonoBehaviour:
@@ -880,6 +880,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0

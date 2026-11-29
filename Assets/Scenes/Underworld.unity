@@ -1099,9 +1099,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 118714125}
 --- !u!135 &1275322
 SphereCollider:
@@ -1882,9 +1893,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1328709515}
 --- !u!135 &2131405
 SphereCollider:
@@ -7930,9 +7952,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1339090937}
 --- !u!135 &10290001
 SphereCollider:
@@ -18873,9 +18906,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1536457492}
 --- !u!135 &23781094
 SphereCollider:
@@ -20645,7 +20689,7 @@ Transform:
   m_GameObject: {fileID: 25888385}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -4.2396545, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -20678,9 +20722,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1257514547}
 --- !u!135 &25888388
 SphereCollider:
@@ -22535,9 +22590,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 367088454}
 --- !u!135 &27614076
 SphereCollider:
@@ -25540,9 +25606,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 824490652}
 --- !u!135 &30325156
 SphereCollider:
@@ -28092,30 +28169,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1151726533}
     m_Modifications:
-    - target: {fileID: 9142570340206917765, guid: 5d1b44018ffe9485a93aa9685a1c7f91, type: 3}
-      propertyPath: speed
-      value: 30
-      objectReference: {fileID: 0}
-    - target: {fileID: 9142570340206917765, guid: 5d1b44018ffe9485a93aa9685a1c7f91, type: 3}
-      propertyPath: maxSpeed
-      value: 200
-      objectReference: {fileID: 0}
-    - target: {fileID: 9142570340206917765, guid: 5d1b44018ffe9485a93aa9685a1c7f91, type: 3}
-      propertyPath: burstSize
-      value: 10
-      objectReference: {fileID: 0}
-    - target: {fileID: 9142570340206917765, guid: 5d1b44018ffe9485a93aa9685a1c7f91, type: 3}
-      propertyPath: burstVertical
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 9142570340206917765, guid: 5d1b44018ffe9485a93aa9685a1c7f91, type: 3}
-      propertyPath: distanceFromGround
-      value: 0.1
-      objectReference: {fileID: 0}
-    - target: {fileID: 9142570340206917765, guid: 5d1b44018ffe9485a93aa9685a1c7f91, type: 3}
-      propertyPath: groundLayer.m_Bits
-      value: 128
-      objectReference: {fileID: 0}
     - target: {fileID: 4882720805550125282, guid: 1bf24705fde2a4153b469ca0687fad92, type: 3}
       propertyPath: m_Name
       value: TempEnemy (3)
@@ -28159,6 +28212,30 @@ PrefabInstance:
     - target: {fileID: 6686719259775446605, guid: 1bf24705fde2a4153b469ca0687fad92, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9142570340206917765, guid: 5d1b44018ffe9485a93aa9685a1c7f91, type: 3}
+      propertyPath: speed
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 9142570340206917765, guid: 5d1b44018ffe9485a93aa9685a1c7f91, type: 3}
+      propertyPath: maxSpeed
+      value: 200
+      objectReference: {fileID: 0}
+    - target: {fileID: 9142570340206917765, guid: 5d1b44018ffe9485a93aa9685a1c7f91, type: 3}
+      propertyPath: burstSize
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 9142570340206917765, guid: 5d1b44018ffe9485a93aa9685a1c7f91, type: 3}
+      propertyPath: burstVertical
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 9142570340206917765, guid: 5d1b44018ffe9485a93aa9685a1c7f91, type: 3}
+      propertyPath: distanceFromGround
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9142570340206917765, guid: 5d1b44018ffe9485a93aa9685a1c7f91, type: 3}
+      propertyPath: groundLayer.m_Bits
+      value: 128
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -42634,7 +42711,7 @@ Transform:
   m_GameObject: {fileID: 49456715}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -2.7489624, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -42667,9 +42744,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 761449306}
 --- !u!135 &49456718
 SphereCollider:
@@ -43334,9 +43422,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 2107580011}
 --- !u!135 &50111409
 SphereCollider:
@@ -48513,9 +48612,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 711264714}
 --- !u!135 &56150927
 SphereCollider:
@@ -67101,9 +67211,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 2090257731}
 --- !u!135 &79033032
 SphereCollider:
@@ -68489,9 +68610,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 961467543}
 --- !u!135 &80191403
 SphereCollider:
@@ -70637,9 +70769,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 721855384}
 --- !u!135 &82712070
 SphereCollider:
@@ -76534,7 +76677,7 @@ Transform:
   m_GameObject: {fileID: 89680702}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -1.1636963, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -76567,9 +76710,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 974165795}
 --- !u!135 &89680705
 SphereCollider:
@@ -80580,9 +80734,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1062828414}
 --- !u!135 &95323505
 SphereCollider:
@@ -107966,9 +108131,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 607318558}
 --- !u!135 &129413994
 SphereCollider:
@@ -108720,7 +108896,7 @@ Transform:
   m_GameObject: {fileID: 130150462}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -2.9590454, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -108753,9 +108929,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1500604056}
 --- !u!135 &130150465
 SphereCollider:
@@ -125474,9 +125661,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 818344727}
 --- !u!135 &149918858
 SphereCollider:
@@ -134994,9 +135192,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1935971456}
 --- !u!135 &163148447
 SphereCollider:
@@ -150822,9 +151031,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1822587693}
 --- !u!135 &182223489
 SphereCollider:
@@ -168239,9 +168459,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1790973227}
 --- !u!135 &205102156
 SphereCollider:
@@ -183916,9 +184147,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1350857216}
 --- !u!135 &227361822
 SphereCollider:
@@ -209680,9 +209922,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 204317903}
 --- !u!135 &258157614
 SphereCollider:
@@ -214105,9 +214358,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1460969341}
 --- !u!135 &263344756
 SphereCollider:
@@ -218363,9 +218627,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1064143123}
 --- !u!135 &268515797
 SphereCollider:
@@ -222836,9 +223111,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1041095155}
 --- !u!135 &273940302
 SphereCollider:
@@ -229233,9 +229519,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 482497203}
 --- !u!135 &281669287
 SphereCollider:
@@ -237785,9 +238082,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 619708576}
 --- !u!135 &292834676
 SphereCollider:
@@ -240846,9 +241154,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 50370717}
 --- !u!135 &296830125
 SphereCollider:
@@ -243584,9 +243903,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 736017826}
 --- !u!135 &300705479
 SphereCollider:
@@ -250815,9 +251145,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 999898450}
 --- !u!135 &308502863
 SphereCollider:
@@ -257970,9 +258311,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1926667510}
 --- !u!135 &316270638
 SphereCollider:
@@ -286963,7 +287315,7 @@ Transform:
   m_GameObject: {fileID: 351584766}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -1.8441162, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -286996,9 +287348,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1538485428}
 --- !u!135 &351584769
 SphereCollider:
@@ -290813,7 +291176,7 @@ Transform:
   m_GameObject: {fileID: 355771269}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -1.2329712, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -290846,9 +291209,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 151528088}
 --- !u!135 &355771272
 SphereCollider:
@@ -296867,9 +297241,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1177472542}
 --- !u!135 &362511952
 SphereCollider:
@@ -297847,9 +298232,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 20272427}
 --- !u!135 &363641100
 SphereCollider:
@@ -301816,7 +302212,7 @@ Transform:
   m_GameObject: {fileID: 367215547}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.9111938, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -301849,9 +302245,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1098775098}
 --- !u!135 &367215550
 SphereCollider:
@@ -331140,9 +331547,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 2068182450}
 --- !u!135 &402695887
 SphereCollider:
@@ -333063,9 +333481,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 436059288}
 --- !u!135 &404459844
 SphereCollider:
@@ -335035,9 +335464,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1018004197}
 --- !u!135 &407624563
 SphereCollider:
@@ -342020,9 +342460,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1164086336}
 --- !u!135 &417233873
 SphereCollider:
@@ -346484,9 +346935,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 425261637}
 --- !u!135 &424217915
 SphereCollider:
@@ -365698,7 +366160,7 @@ Transform:
   m_GameObject: {fileID: 451104738}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.5066528, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -365731,9 +366193,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 734772873}
 --- !u!135 &451104741
 SphereCollider:
@@ -399513,7 +399986,7 @@ Transform:
   m_GameObject: {fileID: 493215447}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -2.0789795, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -399546,9 +400019,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1487243993}
 --- !u!135 &493215450
 SphereCollider:
@@ -400271,9 +400755,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 2092021392}
 --- !u!135 &494172997
 SphereCollider:
@@ -411499,7 +411994,7 @@ Transform:
   m_GameObject: {fileID: 508554822}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -4.161316, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -411532,9 +412027,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1119431154}
 --- !u!135 &508554825
 SphereCollider:
@@ -422761,9 +423267,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 474031170}
 --- !u!135 &522458523
 SphereCollider:
@@ -425913,9 +426430,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 132335055}
 --- !u!135 &525732572
 SphereCollider:
@@ -430049,9 +430577,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1404857691}
 --- !u!135 &531207298
 SphereCollider:
@@ -432389,9 +432928,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1561046053}
 --- !u!135 &533685317
 SphereCollider:
@@ -457683,9 +458233,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 999549089}
 --- !u!135 &564302806
 SphereCollider:
@@ -465028,9 +465589,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1198471082}
 --- !u!135 &574956893
 SphereCollider:
@@ -467699,9 +468271,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 384992880}
 --- !u!135 &578793316
 SphereCollider:
@@ -468334,9 +468917,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1002860272}
 --- !u!135 &579268897
 SphereCollider:
@@ -469125,9 +469719,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 911159870}
 --- !u!135 &580652971
 SphereCollider:
@@ -488558,9 +489163,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 131185444}
 --- !u!135 &607820976
 SphereCollider:
@@ -496942,9 +497558,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1323431727}
 --- !u!135 &616797817
 SphereCollider:
@@ -502601,9 +503228,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 442102417}
 --- !u!135 &622316617
 SphereCollider:
@@ -506150,9 +506788,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1110805810}
 --- !u!135 &626942136
 SphereCollider:
@@ -523395,9 +524044,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1832236205}
 --- !u!135 &648786773
 SphereCollider:
@@ -524980,7 +525640,7 @@ Transform:
   m_GameObject: {fileID: 651329946}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -1.6863403, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -525013,9 +525673,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1144963969}
 --- !u!135 &651329949
 SphereCollider:
@@ -543803,9 +544474,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 2042140064}
 --- !u!135 &674834011
 SphereCollider:
@@ -547324,9 +548006,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1591740164}
 --- !u!135 &679173682
 SphereCollider:
@@ -551820,9 +552513,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 703522318}
 --- !u!135 &683975348
 SphereCollider:
@@ -553520,9 +554224,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1245048566}
 --- !u!135 &687721742
 SphereCollider:
@@ -563195,7 +563910,7 @@ Transform:
   m_GameObject: {fileID: 699262745}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -4.144043, z: 0.00048828125}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -563228,9 +563943,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1785827603}
 --- !u!135 &699262748
 SphereCollider:
@@ -563493,9 +564219,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SlashEnemy
   attackIndicator: {fileID: 777875950}
   attackableDirection: 1
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 5
   maxDistance: 2
   perfectThreshold: 0.9
+  deathsound: {fileID: 0}
   slashTransform: {fileID: 777875951}
 --- !u!135 &699742580
 SphereCollider:
@@ -581927,9 +582664,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 840442633}
 --- !u!135 &719357452
 SphereCollider:
@@ -586050,7 +586798,7 @@ Transform:
   m_GameObject: {fileID: 724875853}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -1.5873432, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -586083,9 +586831,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 333882627}
 --- !u!135 &724875856
 SphereCollider:
@@ -586375,9 +587134,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 60157015}
 --- !u!135 &725079336
 SphereCollider:
@@ -606206,7 +606976,7 @@ Transform:
   m_GameObject: {fileID: 750594708}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -2.9041672, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -606239,9 +607009,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1909628979}
 --- !u!135 &750594711
 SphereCollider:
@@ -608531,7 +609312,7 @@ Transform:
   m_GameObject: {fileID: 753161055}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -2.9851074, z: -0.00012207031}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -608564,9 +609345,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1242711482}
 --- !u!135 &753161058
 SphereCollider:
@@ -632302,9 +633094,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 2082550792}
 --- !u!135 &783279886
 SphereCollider:
@@ -636416,9 +637219,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1919328134}
 --- !u!135 &788659754
 SphereCollider:
@@ -640556,7 +641370,7 @@ Transform:
   m_GameObject: {fileID: 794423704}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -0.9759369, z: 0.00012207031}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -640589,9 +641403,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 2120274039}
 --- !u!135 &794423707
 SphereCollider:
@@ -641196,9 +642021,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1758769070}
 --- !u!135 &796571066
 SphereCollider:
@@ -642767,9 +643603,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1433125918}
 --- !u!135 &798489608
 SphereCollider:
@@ -643930,9 +644777,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 926696534}
 --- !u!135 &800414870
 SphereCollider:
@@ -655873,9 +656731,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1487513012}
 --- !u!135 &813053644
 SphereCollider:
@@ -666811,9 +667680,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1483839558}
 --- !u!135 &826645314
 SphereCollider:
@@ -670075,9 +670955,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 2111975099}
 --- !u!135 &830217383
 SphereCollider:
@@ -678316,7 +679207,7 @@ Transform:
   m_GameObject: {fileID: 840936734}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.1323433, z: 0.000030517578}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -678349,9 +679240,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 761499118}
 --- !u!135 &840936737
 SphereCollider:
@@ -690151,9 +691053,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 817188548}
 --- !u!135 &857769546
 SphereCollider:
@@ -696009,9 +696922,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1898385585}
 --- !u!135 &865999156
 SphereCollider:
@@ -702948,9 +703872,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 2107087727}
 --- !u!135 &873847376
 SphereCollider:
@@ -703670,7 +704605,7 @@ Transform:
   m_GameObject: {fileID: 874549219}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -2.3764038, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -703703,9 +704638,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1281210396}
 --- !u!135 &874549222
 SphereCollider:
@@ -710244,7 +711190,7 @@ Transform:
   m_GameObject: {fileID: 881636239}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -2.725634, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -710277,9 +711223,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 341849736}
 --- !u!135 &881636242
 SphereCollider:
@@ -714043,9 +715000,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1249487919}
 --- !u!135 &885521267
 SphereCollider:
@@ -721458,9 +722426,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1214438431}
 --- !u!135 &895256470
 SphereCollider:
@@ -723980,9 +724959,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1592668693}
 --- !u!135 &897224924
 SphereCollider:
@@ -724621,7 +725611,7 @@ Transform:
   m_GameObject: {fileID: 897908200}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -1.7874146, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -724654,9 +725644,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 809013423}
 --- !u!135 &897908203
 SphereCollider:
@@ -726600,9 +727601,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1053746378}
 --- !u!135 &899334816
 SphereCollider:
@@ -741391,9 +742403,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1834429765}
 --- !u!135 &917252086
 SphereCollider:
@@ -769206,9 +770229,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1032485844}
 --- !u!135 &952035058
 SphereCollider:
@@ -769523,7 +770557,7 @@ Transform:
   m_GameObject: {fileID: 952338641}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -2.734314, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -769556,9 +770590,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 2032655160}
 --- !u!135 &952338644
 SphereCollider:
@@ -774945,9 +775990,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1619170280}
 --- !u!135 &957661368
 SphereCollider:
@@ -776410,9 +777466,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1355358954}
 --- !u!135 &959724794
 SphereCollider:
@@ -781698,7 +782765,7 @@ MonoBehaviour:
       Offset: {x: 0, y: 0}
   CenterOnActivate: 1
   TargetOffset: {x: 0, y: -0.09, z: 0}
-  Damping: {x: 2, y: 2}
+  Damping: {x: 0.3, y: 0.3}
   Lookahead:
     Enabled: 0
     Time: 0
@@ -781717,11 +782784,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineFollow
   TrackerSettings:
-    BindingMode: 1
+    BindingMode: 0
     PositionDamping: {x: 0, y: 0, z: 0}
     AngularDampingMode: 0
-    RotationDamping: {x: 1, y: 1, z: 1}
-    QuaternionDamping: 1
+    RotationDamping: {x: 0.2, y: 0.2, z: 0.2}
+    QuaternionDamping: 0.2
   FollowOffset: {x: 0, y: 0, z: -0.43}
 --- !u!114 &965277804
 MonoBehaviour:
@@ -786956,9 +788023,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1120793842}
 --- !u!135 &972754827
 SphereCollider:
@@ -800916,9 +801994,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1932420625}
 --- !u!135 &989915786
 SphereCollider:
@@ -808618,9 +809707,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1652563894}
 --- !u!135 &999194563
 SphereCollider:
@@ -818588,9 +819688,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 585475446}
 --- !u!135 &1010185067
 SphereCollider:
@@ -826010,9 +827121,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 978889134}
 --- !u!135 &1018220645
 SphereCollider:
@@ -828391,9 +829513,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1779235987}
 --- !u!135 &1021895198
 SphereCollider:
@@ -829142,9 +830275,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 2125186714}
 --- !u!135 &1023493580
 SphereCollider:
@@ -830985,9 +832129,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 682548157}
 --- !u!135 &1025969688
 SphereCollider:
@@ -834358,9 +835513,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 780921131}
 --- !u!135 &1028888293
 SphereCollider:
@@ -841411,9 +842577,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1294854996}
 --- !u!135 &1037169223
 SphereCollider:
@@ -842503,9 +843680,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1307999114}
 --- !u!135 &1038208732
 SphereCollider:
@@ -846381,9 +847569,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 809950036}
 --- !u!135 &1043335461
 SphereCollider:
@@ -848376,7 +849575,7 @@ Transform:
   m_GameObject: {fileID: 1045748629}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.3653717, z: 0.000061035156}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -848409,9 +849608,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 339158789}
 --- !u!135 &1045748632
 SphereCollider:
@@ -848974,9 +850184,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 290965661}
 --- !u!135 &1046512152
 SphereCollider:
@@ -857316,9 +858537,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 226037400}
 --- !u!135 &1057634151
 SphereCollider:
@@ -859794,7 +861026,7 @@ Transform:
   m_GameObject: {fileID: 1060198729}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.2506104, z: 0.00024414062}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -859827,9 +861059,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 760507380}
 --- !u!135 &1060198732
 SphereCollider:
@@ -861398,9 +862641,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1441441366}
 --- !u!135 &1062355441
 SphereCollider:
@@ -861505,7 +862759,7 @@ Transform:
   m_GameObject: {fileID: 1062370768}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -1.7240295, z: -0.000030517578}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -861538,9 +862792,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1572064126}
 --- !u!135 &1062370771
 SphereCollider:
@@ -869770,9 +871035,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 876222617}
 --- !u!135 &1071643684
 SphereCollider:
@@ -890375,9 +891651,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1400641397}
 --- !u!135 &1098669310
 SphereCollider:
@@ -892579,7 +893866,7 @@ Transform:
   m_GameObject: {fileID: 1102030153}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.7268677, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -892612,9 +893899,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 304016895}
 --- !u!135 &1102030156
 SphereCollider:
@@ -917033,9 +918331,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1401032059}
 --- !u!135 &1131976494
 SphereCollider:
@@ -924241,9 +925550,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1856482238}
 --- !u!135 &1142460175
 SphereCollider:
@@ -930066,9 +931386,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 21496135}
 --- !u!135 &1149572168
 SphereCollider:
@@ -941697,9 +943028,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 380210741}
 --- !u!135 &1163895006
 SphereCollider:
@@ -944177,9 +945519,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 398702660}
 --- !u!135 &1166760801
 SphereCollider:
@@ -945400,9 +946753,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1826084720}
 --- !u!135 &1168586561
 SphereCollider:
@@ -948405,7 +949769,7 @@ Transform:
   m_GameObject: {fileID: 1173375907}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.7573242, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -948438,9 +949802,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1521969947}
 --- !u!135 &1173375910
 SphereCollider:
@@ -957278,7 +958653,7 @@ Transform:
   m_GameObject: {fileID: 1186288461}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -2.3880615, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -957311,9 +958686,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 466539231}
 --- !u!135 &1186288464
 SphereCollider:
@@ -958604,9 +959990,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 310271822}
 --- !u!135 &1188076912
 SphereCollider:
@@ -959107,9 +960504,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1312098400}
 --- !u!135 &1188503738
 SphereCollider:
@@ -960325,9 +961733,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 621584207}
 --- !u!135 &1189782785
 SphereCollider:
@@ -990059,9 +991478,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1510089075}
 --- !u!135 &1226009242
 SphereCollider:
@@ -990382,7 +991812,7 @@ Transform:
   m_GameObject: {fileID: 1226187213}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.7035522, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -990415,9 +991845,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 465031114}
 --- !u!135 &1226187216
 SphereCollider:
@@ -997437,7 +998878,7 @@ Transform:
   m_GameObject: {fileID: 1236410889}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -1.359375, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -997470,9 +998911,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1485542315}
 --- !u!135 &1236410892
 SphereCollider:
@@ -1005205,9 +1006657,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 551860404}
 --- !u!135 &1246641673
 SphereCollider:
@@ -1052207,9 +1053670,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 829636029}
 --- !u!135 &1308482785
 SphereCollider:
@@ -1070598,9 +1072072,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 2019676501}
 --- !u!135 &1321684181
 SphereCollider:
@@ -1080218,7 +1081703,7 @@ Transform:
   m_GameObject: {fileID: 1333717128}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -1.8093262, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1080251,9 +1081736,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1168554659}
 --- !u!135 &1333717131
 SphereCollider:
@@ -1087526,9 +1089022,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1846123804}
 --- !u!135 &1341928941
 SphereCollider:
@@ -1090558,7 +1092065,7 @@ Transform:
   m_GameObject: {fileID: 1346755351}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -2.4187622, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1090591,9 +1092098,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 765601934}
 --- !u!135 &1346755354
 SphereCollider:
@@ -1091043,9 +1092561,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 982372756}
 --- !u!135 &1347089171
 SphereCollider:
@@ -1097998,9 +1099527,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1010612530}
 --- !u!135 &1354484772
 SphereCollider:
@@ -1104363,9 +1105903,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 492146472}
 --- !u!135 &1361383954
 SphereCollider:
@@ -1111085,9 +1112636,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1916420842}
 --- !u!135 &1371050938
 SphereCollider:
@@ -1125848,9 +1127410,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 503038873}
 --- !u!135 &1389715577
 SphereCollider:
@@ -1130874,9 +1132447,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 746247336}
 --- !u!135 &1396108724
 SphereCollider:
@@ -1133831,9 +1135415,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1360986490}
 --- !u!135 &1399328009
 SphereCollider:
@@ -1140568,9 +1142163,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1455624836}
 --- !u!135 &1408434319
 SphereCollider:
@@ -1148165,9 +1149771,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 51317146}
 --- !u!135 &1416618535
 SphereCollider:
@@ -1160429,7 +1162046,7 @@ MonoBehaviour:
     randX: 1
     randY: 1
     xRange: {x: -7, y: 7}
-    yRange: {x: 4, y: 7}
+    yRange: {x: 2.8, y: 3.2}
   - weight: 3
     prefab: {fileID: 2400207242838441746, guid: 05f3599945074473e96efa9ada7bcba0, type: 3}
     randX: 1
@@ -1160451,7 +1162068,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TileTheMaterial
   textureProperty: _BaseMap
-  size: 1
+  size: 2.5
 --- !u!64 &1431314682
 MeshCollider:
   m_ObjectHideFlags: 0
@@ -1177896,9 +1179513,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 528400405}
 --- !u!135 &1452212262
 SphereCollider:
@@ -1195419,9 +1197047,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1770847433}
 --- !u!135 &1472757608
 SphereCollider:
@@ -1197435,9 +1199074,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1949549911}
 --- !u!135 &1475232971
 SphereCollider:
@@ -1202810,9 +1204460,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1302797410}
 --- !u!135 &1480850582
 SphereCollider:
@@ -1214542,9 +1216203,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1779807889}
 --- !u!135 &1492335782
 SphereCollider:
@@ -1228180,7 +1229852,7 @@ Transform:
   m_GameObject: {fileID: 1508561853}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.8652344, z: -0.00048828125}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1228213,9 +1229885,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1590537733}
 --- !u!135 &1508561856
 SphereCollider:
@@ -1228473,9 +1230156,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1062676175}
 --- !u!135 &1508884036
 SphereCollider:
@@ -1230701,7 +1232395,7 @@ Transform:
   m_GameObject: {fileID: 1511749929}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -2.006073, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1230734,9 +1232428,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 800952320}
 --- !u!135 &1511749932
 SphereCollider:
@@ -1236902,9 +1238607,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1571597881}
 --- !u!135 &1517541415
 SphereCollider:
@@ -1242502,9 +1244218,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 284866478}
 --- !u!135 &1523541351
 SphereCollider:
@@ -1243133,7 +1244860,7 @@ Transform:
   m_GameObject: {fileID: 1524317492}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -1.3573303, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1243166,9 +1244893,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 229761792}
 --- !u!135 &1524317495
 SphereCollider:
@@ -1273625,7 +1275363,7 @@ Transform:
   m_GameObject: {fileID: 1561582239}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.2346802, z: -0.00048828125}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1273658,9 +1275396,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1658666969}
 --- !u!135 &1561582242
 SphereCollider:
@@ -1275133,9 +1276882,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1242249952}
 --- !u!135 &1563554654
 SphereCollider:
@@ -1289733,9 +1291493,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1678439763}
 --- !u!135 &1582206326
 SphereCollider:
@@ -1295148,9 +1296919,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1639279259}
 --- !u!135 &1588420531
 SphereCollider:
@@ -1296121,7 +1297903,7 @@ Transform:
   m_GameObject: {fileID: 1590079750}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.4581604, z: 0.00012207031}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1296154,9 +1297936,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 204419575}
 --- !u!135 &1590079753
 SphereCollider:
@@ -1302059,9 +1303852,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 140405045}
 --- !u!135 &1594636657
 SphereCollider:
@@ -1315994,7 +1317798,7 @@ Transform:
   m_GameObject: {fileID: 1612472450}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -4.2755127, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1316027,9 +1317831,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1144077496}
 --- !u!135 &1612472453
 SphereCollider:
@@ -1317427,9 +1319242,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 628479087}
 --- !u!135 &1613585656
 SphereCollider:
@@ -1318741,9 +1320567,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1680444804}
 --- !u!135 &1615634439
 SphereCollider:
@@ -1323677,9 +1325514,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 2100554030}
 --- !u!135 &1621783310
 SphereCollider:
@@ -1333016,7 +1334864,7 @@ Transform:
   m_GameObject: {fileID: 1633992611}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -2.4378662, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1333049,9 +1334897,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 283550485}
 --- !u!135 &1633992614
 SphereCollider:
@@ -1359913,7 +1361772,7 @@ Transform:
   m_GameObject: {fileID: 1666228974}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -1.5145874, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1359946,9 +1361805,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1215916681}
 --- !u!135 &1666228977
 SphereCollider:
@@ -1386758,9 +1388628,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 377451958}
 --- !u!135 &1698674546
 SphereCollider:
@@ -1394252,9 +1396133,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 361872216}
 --- !u!135 &1706038741
 SphereCollider:
@@ -1403093,9 +1404985,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1647623482}
 --- !u!135 &1716760119
 SphereCollider:
@@ -1404831,7 +1406734,7 @@ Transform:
   m_GameObject: {fileID: 1719472190}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.6429443, z: 0.0009765625}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1404864,9 +1406767,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 771547640}
 --- !u!135 &1719472193
 SphereCollider:
@@ -1411278,9 +1413192,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1063148495}
 --- !u!135 &1727841158
 SphereCollider:
@@ -1415754,9 +1417679,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1160177410}
 --- !u!135 &1733401838
 SphereCollider:
@@ -1425059,9 +1426995,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 709094448}
 --- !u!135 &1744844995
 SphereCollider:
@@ -1432521,9 +1434468,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1956284358}
 --- !u!135 &1754675636
 SphereCollider:
@@ -1444239,9 +1446197,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1851025105}
 --- !u!135 &1769662330
 SphereCollider:
@@ -1444347,9 +1446316,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 634887354}
 --- !u!135 &1769719666
 SphereCollider:
@@ -1466977,9 +1468957,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1316647428}
 --- !u!135 &1797132545
 SphereCollider:
@@ -1470322,7 +1472313,7 @@ Transform:
   m_GameObject: {fileID: 1801978245}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.850708, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1470355,9 +1472346,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 628357395}
 --- !u!135 &1801978248
 SphereCollider:
@@ -1471184,7 +1473186,7 @@ Transform:
   m_GameObject: {fileID: 1803064996}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.375122, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1471217,9 +1473219,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1056281109}
 --- !u!135 &1803064999
 SphereCollider:
@@ -1476353,7 +1478366,7 @@ Transform:
   m_GameObject: {fileID: 1808532093}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -2.3553467, z: -0.00012207031}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1476386,9 +1478399,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 2124709444}
 --- !u!135 &1808532096
 SphereCollider:
@@ -1479535,9 +1481559,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1507730570}
 --- !u!135 &1811952021
 SphereCollider:
@@ -1479947,7 +1481982,7 @@ Transform:
   m_GameObject: {fileID: 1812556853}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -1.6488037, z: -0.00048828125}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1479980,9 +1482015,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 434217868}
 --- !u!135 &1812556856
 SphereCollider:
@@ -1489525,7 +1491571,7 @@ Transform:
   m_GameObject: {fileID: 1825841144}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -2.1919403, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1489558,9 +1491604,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 882856258}
 --- !u!135 &1825841147
 SphereCollider:
@@ -1494471,9 +1496528,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1639404415}
 --- !u!135 &1831263332
 SphereCollider:
@@ -1503909,9 +1505977,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1001262910}
 --- !u!135 &1841962606
 SphereCollider:
@@ -1511757,9 +1513836,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 489623700}
 --- !u!135 &1851657493
 SphereCollider:
@@ -1518049,9 +1520139,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 190204439}
 --- !u!135 &1860331955
 SphereCollider:
@@ -1520005,9 +1522106,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1564785635}
 --- !u!135 &1862206080
 SphereCollider:
@@ -1526608,9 +1528720,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1579122543}
 --- !u!135 &1870373931
 SphereCollider:
@@ -1527750,9 +1529873,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 675554150}
 --- !u!135 &1871375682
 SphereCollider:
@@ -1544865,9 +1546999,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 36666429}
 --- !u!135 &1891894351
 SphereCollider:
@@ -1552502,9 +1554647,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1367207777}
 --- !u!135 &1900293971
 SphereCollider:
@@ -1552944,7 +1555100,7 @@ Transform:
   m_GameObject: {fileID: 1900709546}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -4.1848145, z: 0.00048828125}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1552977,9 +1555133,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1854612773}
 --- !u!135 &1900709549
 SphereCollider:
@@ -1553803,9 +1555970,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1680854800}
 --- !u!135 &1901793536
 SphereCollider:
@@ -1554617,9 +1556795,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 730535140}
 --- !u!135 &1903065293
 SphereCollider:
@@ -1555516,6 +1557705,22 @@ MonoBehaviour:
   windowLength: 1
   missPenalty: 5
   cooldown: 0.1
+  reachTime: 0.3
+  extraWidth: 0.75
+  extraHeight: 2.5
+  strokeThreshold: 0.04
+  maxStrokeCurviness: 0.6
+  strokeSampleSpacing: 4
+  circleAnchor: {x: 0.5, y: 0.62}
+  circleRadius: 0.16
+  circleRingColor: {r: 1, g: 0.82, b: 0.35, a: 0.25}
+  sparkColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
+  sparkLifetime: 0.3
+  sparkSize: {x: 9, y: 18}
+  sparkSpacing: 9
+  flickThreshold: 0.8
+  flickRearm: 0.35
+  inputBuffer: 0.15
 --- !u!114 &1904166194
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1555531,14 +1557736,25 @@ MonoBehaviour:
   speed: 30
   maxSpeed: 150
   minSpeed: 7
-  mouseSens: 0.05
-  sideBurst: 20
+  sideBurst: 10
   forwardBurst: 10
   burstVertical: 10
   burstFade: 20
   decayRate: 0
   rampTime: 5
   rampStartPercent: 0.084
+  maxStrafeSpeed: 18
+  strafeSpeedPerForward: 0.15
+  strafeAcceleration: 140
+  strafeDeceleration: 220
+  maxLeanAngle: 15
+  leanSmoothing: 10
+  deflectSpeed: 18
+  deflectMinFacing: 0.2
+  trackHalfWidth: 9.5
+  deflectFlipTime: 0.3
+  openingLookAhead: 4
+  cameraTarget: {fileID: 1831711362}
   groundLayer:
     serializedVersion: 2
     m_Bits: 128
@@ -1607388,7 +1609604,7 @@ Transform:
   m_GameObject: {fileID: 1964590474}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.246582, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1607421,9 +1609637,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1536860315}
 --- !u!135 &1964590477
 SphereCollider:
@@ -1614289,9 +1616516,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 807926486}
 --- !u!135 &1974104479
 SphereCollider:
@@ -1624928,9 +1627166,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 597171484}
 --- !u!135 &1985912467
 SphereCollider:
@@ -1631160,9 +1633409,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 46164888}
 --- !u!135 &1993878696
 SphereCollider:
@@ -1635955,9 +1638215,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1538083493}
 --- !u!135 &2000888576
 SphereCollider:
@@ -1655281,7 +1657552,7 @@ Transform:
   m_GameObject: {fileID: 2024953820}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.934021, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1655314,9 +1657585,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1264269112}
 --- !u!135 &2024953823
 SphereCollider:
@@ -1656195,9 +1658477,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 269522920}
 --- !u!135 &2025739292
 SphereCollider:
@@ -1658805,9 +1661098,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1968198333}
 --- !u!135 &2028544709
 SphereCollider:
@@ -1682646,9 +1684950,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 209632775}
 --- !u!135 &2058034252
 SphereCollider:
@@ -1709918,7 +1712233,7 @@ Transform:
   m_GameObject: {fileID: 2092352031}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -2.0302124, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1709951,9 +1712266,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1635219307}
 --- !u!135 &2092352034
 SphereCollider:
@@ -1722340,7 +1724666,7 @@ Transform:
   m_GameObject: {fileID: 2108194906}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.5471191, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1722373,9 +1724699,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 114991142}
 --- !u!135 &2108194909
 SphereCollider:
@@ -1724270,7 +1726607,7 @@ Transform:
   m_GameObject: {fileID: 2110085153}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: 1, z: -0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.694458, z: 0}
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -1724303,9 +1726640,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1775109502}
 --- !u!135 &2110085156
 SphereCollider:
@@ -1739272,9 +1741620,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 582572183}
 --- !u!135 &2128371813
 SphereCollider:
@@ -1745141,9 +1747500,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 1928367241}
 --- !u!135 &2135264263
 SphereCollider:
@@ -1751995,9 +1754365,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 2035457669}
 --- !u!135 &2146201414
 SphereCollider:
@@ -1752445,9 +1754826,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PierceEnemy
   attackIndicator: {fileID: 0}
   attackableDirection: 0
+  requireDirection: 1
+  randomDirection: 1
+  stabChance: 0.2
+  airHeight: 2.4
+  trackLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  deathDuration: 0.6
+  indicatorRenderer: {fileID: 0}
+  particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
   perfectThreshold: 0
+  deathsound: {fileID: 0}
   pierceTransform: {fileID: 63588067}
 --- !u!135 &2146660109
 SphereCollider:
