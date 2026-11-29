@@ -8,12 +8,14 @@ Shader "Custom/MistVeil"
         _NoiseContrast ("Noise Contrast", Range(0, 1)) = 0.5
         _ScrollSpeed ("Drift Speed (world units/sec)", Vector) = (0.6, 0.15, 0.4, 0)
         _EdgeFade ("Edge Fade (uv x, uv y)", Vector) = (0.15, 0.15, 0, 0)
+        _EdgeNoise ("Edge Raggedness (uv)", Range(0, 1)) = 0
+        _EdgeNoiseScale ("Edge Raggedness Scale (world units)", Float) = 30
         _NearFade ("Camera Near Fade Distance", Float) = 12
     }
 
     SubShader
     {
-        Tags { "RenderType"="Transparent" "Queue"="Transparent-100" "RenderPipeline"="UniversalPipeline" }
+        Tags { "RenderType"="Transparent" "Queue"="Transparent" "RenderPipeline"="UniversalPipeline" }
         Blend SrcAlpha OneMinusSrcAlpha
         ZWrite Off
         Cull Off
@@ -32,6 +34,8 @@ Shader "Custom/MistVeil"
                 half _NoiseContrast;
                 float4 _ScrollSpeed;
                 float4 _EdgeFade;
+                half _EdgeNoise;
+                float _EdgeNoiseScale;
                 float _NearFade;
             CBUFFER_END
 
@@ -70,8 +74,11 @@ Shader "Custom/MistVeil"
                 float cloud = noise(p) * 0.6 + noise(p * 2.3 + 17.0) * 0.4;
                 float variation = lerp(1.0, cloud, _NoiseContrast);
 
-                float2 edgeDistance = min(input.uv, 1.0 - input.uv);
-                float2 edgeFade = saturate(edgeDistance / max(_EdgeFade.xy, 0.0001));
+                // Push the fade edge in and out with slow noise so edges read as wisps, not a straight line.
+                float3 edgeSample = (input.positionWS + drift * 0.5) / _EdgeNoiseScale;
+                float raggedness = (noise(edgeSample) * 0.65 + noise(edgeSample * 2.7 + 5.0) * 0.35) * _EdgeNoise;
+                float2 edgeDistance = min(input.uv, 1.0 - input.uv) - raggedness;
+                float2 edgeFade = smoothstep(0.0, 1.0, saturate(edgeDistance / max(_EdgeFade.xy, 0.0001)));
                 // Fades out as the camera gets close, so running through a layer doesn't pop.
                 float nearFade = saturate(distance(_WorldSpaceCameraPos, input.positionWS) / max(_NearFade, 0.0001));
 
