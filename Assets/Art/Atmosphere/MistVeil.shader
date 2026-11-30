@@ -11,6 +11,8 @@ Shader "Custom/MistVeil"
         _EdgeNoise ("Edge Raggedness (uv)", Range(0, 1)) = 0
         _EdgeNoiseScale ("Edge Raggedness Scale (world units)", Float) = 30
         _NearFade ("Camera Near Fade Distance", Float) = 12
+        _Roundness ("Roundness (0 = rectangle, 1 = soft oval)", Range(0, 1)) = 0
+        _FarFade ("Fade In Between Distances (start, end; 0,0 = off)", Vector) = (0, 0, 0, 0)
     }
 
     SubShader
@@ -37,6 +39,8 @@ Shader "Custom/MistVeil"
                 half _EdgeNoise;
                 float _EdgeNoiseScale;
                 float _NearFade;
+                half _Roundness;
+                float4 _FarFade;
             CBUFFER_END
 
             struct Attributes { float4 positionOS : POSITION; float2 uv : TEXCOORD0; };
@@ -79,10 +83,19 @@ Shader "Custom/MistVeil"
                 float raggedness = (noise(edgeSample) * 0.65 + noise(edgeSample * 2.7 + 5.0) * 0.35) * _EdgeNoise;
                 float2 edgeDistance = min(input.uv, 1.0 - input.uv) - raggedness;
                 float2 edgeFade = smoothstep(0.0, 1.0, saturate(edgeDistance / max(_EdgeFade.xy, 0.0001)));
-                // Fades out as the camera gets close, so running through a layer doesn't pop.
-                float nearFade = saturate(distance(_WorldSpaceCameraPos, input.positionWS) / max(_NearFade, 0.0001));
+                float rectangleFade = edgeFade.x * edgeFade.y;
 
-                half alpha = _Density * variation * edgeFade.x * edgeFade.y * nearFade;
+                float distanceInsideOval = 1.0 - length(input.uv * 2.0 - 1.0) - raggedness * 2.0;
+                float ovalFade = smoothstep(0.0, 1.0, saturate(distanceInsideOval / max(_EdgeFade.x * 2.0, 0.0001)));
+                float shapeFade = lerp(rectangleFade, ovalFade, _Roundness);
+
+                float cameraDistance = distance(_WorldSpaceCameraPos, input.positionWS);
+                // Fades out as the camera gets close, so running through a layer doesn't pop.
+                float nearFade = saturate(cameraDistance / max(_NearFade, 0.0001));
+                // Fades in with distance, so the layer doesn't appear all at once as a shape on the horizon.
+                float farFade = _FarFade.y > _FarFade.x ? 1.0 - saturate((cameraDistance - _FarFade.x) / (_FarFade.y - _FarFade.x)) : 1.0;
+
+                half alpha = _Density * variation * shapeFade * nearFade * farFade;
                 return half4(_Color.rgb, alpha);
             }
             ENDHLSL

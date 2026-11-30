@@ -25,15 +25,17 @@ Material:
     m_TexEnvs: []
     m_Ints: []
     m_Floats:
-    - _Density: 0.55
-    - _EdgeNoise: 0
+    - _Density: 0.7
+    - _EdgeNoise: 0.25
     - _EdgeNoiseScale: 20
+    - _Roundness: 1
     - _NearFade: 15
     - _NoiseContrast: 0.6
     - _NoiseScale: 10
     m_Colors:
+    - _FarFade: {r: 260, g: 600, b: 0, a: 0}
     - _Color: {r: 0.62, g: 0.78, b: 0.8, a: 1}
-    - _EdgeFade: {r: 0.3, g: 0.35, b: 0, a: 0}
+    - _EdgeFade: {r: 0.5, g: 0.5, b: 0, a: 0}
     - _ScrollSpeed: {r: 0.6, g: 0.15, b: 0.4, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

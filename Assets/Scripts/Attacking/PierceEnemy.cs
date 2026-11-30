@@ -4,6 +4,7 @@ public class PierceEnemy : Enemy
 {
     [SerializeField] private Transform pierceTransform;
     private Vector3 piercePoint => pierceTransform.position;
+    public override Vector3 AimPoint => piercePoint;
 
     /// <summary>
     /// Returns the accuracy from 0-100 based on how close to center the position is

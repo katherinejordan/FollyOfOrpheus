@@ -24,11 +24,16 @@ public abstract class Enemy : MonoBehaviour, IAttackable
 
     private SlashIndicator particleIndicator;
     public AttackDirection RequiredDirection => attackableDirection;
+    public virtual Vector3 AimPoint => transform.position;
 
     [Header("Speed Gain")]
     [SerializeField] protected float baseSpeedGain;
     [SerializeField] protected float maxDistance;
-    [SerializeField] protected float perfectThreshold;
+
+    [Header("Accuracy (0-1, how centred the hit is)")]
+    [SerializeField, Range(0f, 1f)] protected float perfectAccuracy = 0.85f;
+    [SerializeField, Range(0f, 1f)] protected float greatAccuracy = 0.65f;
+    [SerializeField, Range(0f, 1f)] protected float okayAccuracy = 0.45f;
 
     private Animator animator;
 
@@ -104,8 +109,27 @@ public abstract class Enemy : MonoBehaviour, IAttackable
     protected void Boost(float accuracy)
     {
         if (player == null) return;
-        if (accuracy >= perfectThreshold) player.Boost(baseSpeedGain, AccuracyLevel.PERFECT);
-        else player.Boost(accuracy * baseSpeedGain, AccuracyLevel.OKAY);
+        AccuracyLevel level = LevelFor(accuracy);
+        player.Boost(baseSpeedGain * SpeedGainMultiplier(level), level);
+    }
+
+    private AccuracyLevel LevelFor(float accuracy)
+    {
+        if (accuracy >= perfectAccuracy) return AccuracyLevel.PERFECT;
+        if (accuracy >= greatAccuracy) return AccuracyLevel.GREAT;
+        if (accuracy >= okayAccuracy) return AccuracyLevel.OKAY;
+        return AccuracyLevel.POOR;
+    }
+
+    private static float SpeedGainMultiplier(AccuracyLevel level)
+    {
+        switch (level)
+        {
+            case AccuracyLevel.PERFECT: return 1f;
+            case AccuracyLevel.GREAT: return 0.75f;
+            case AccuracyLevel.OKAY: return 0.5f;
+            default: return 0.25f;
+        }
     }
 
     protected virtual void Die()

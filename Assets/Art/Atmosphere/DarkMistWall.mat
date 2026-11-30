@@ -26,7 +26,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _Density: 0.85
-    - _EdgeNoise: 0
+    - _EdgeNoise: 0.35
     - _EdgeNoiseScale: 35
     - _NearFade: 6
     - _NoiseContrast: 0.55

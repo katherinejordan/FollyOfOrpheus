@@ -1111,7 +1111,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 118714125}
 --- !u!135 &1275322
@@ -1905,7 +1907,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1328709515}
 --- !u!135 &2131405
@@ -7964,7 +7968,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1339090937}
 --- !u!135 &10290001
@@ -18918,7 +18924,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1536457492}
 --- !u!135 &23781094
@@ -20734,7 +20742,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1257514547}
 --- !u!135 &25888388
@@ -22602,7 +22612,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 367088454}
 --- !u!135 &27614076
@@ -25618,7 +25630,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 824490652}
 --- !u!135 &30325156
@@ -42756,7 +42770,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 761449306}
 --- !u!135 &49456718
@@ -43434,7 +43450,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 2107580011}
 --- !u!135 &50111409
@@ -48624,7 +48642,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 711264714}
 --- !u!135 &56150927
@@ -67313,7 +67333,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 2090257731}
 --- !u!135 &79033032
@@ -68712,7 +68734,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 961467543}
 --- !u!135 &80191403
@@ -70871,7 +70895,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 721855384}
 --- !u!135 &82712070
@@ -76812,7 +76838,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 974165795}
 --- !u!135 &89680705
@@ -80836,7 +80864,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1062828414}
 --- !u!135 &95323505
@@ -108233,7 +108263,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 607318558}
 --- !u!135 &129413994
@@ -109031,7 +109063,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1500604056}
 --- !u!135 &130150465
@@ -110747,6 +110781,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OrphFollow
   target: {fileID: 1904166191}
   offset: {x: -3.05, y: 45.9, z: 200}
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 128
 --- !u!1 &131603313
 GameObject:
   m_ObjectHideFlags: 0
@@ -112751,6 +112788,38 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 712223059}
+  m_Father: {fileID: 1313930122}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &133062544
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 133062545}
+  m_Layer: 0
+  m_Name: ScaledRock (1)(Clone) (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &133062545
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 133062544}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.05495783, y: 0.9694761, z: -0.05722087, w: 0.23199467}
+  m_LocalPosition: {x: 14, y: -0.2, z: 9991.5}
+  m_LocalScale: {x: 4.4964147, y: 3.0859175, z: 4.4964147}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1725777218}
   m_Father: {fileID: 1313930122}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &133082031
@@ -121626,6 +121695,82 @@ Transform:
   - {fileID: 893231172}
   m_Father: {fileID: 1313930122}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &145772499
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 145772500}
+  - component: {fileID: 145772502}
+  - component: {fileID: 145772501}
+  m_Layer: 5
+  m_Name: Death
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 0
+--- !u!224 &145772500
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 145772499}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1935954050}
+  m_Father: {fileID: 327485457}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 594, y: 325}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &145772501
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 145772499}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -1281508352, guid: ae02f4bd5d79d46fabb1a472f5d31e90, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &145772502
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 145772499}
+  m_CullTransparentMesh: 1
 --- !u!1 &145905000
 GameObject:
   m_ObjectHideFlags: 0
@@ -125763,7 +125908,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 818344727}
 --- !u!135 &149918858
@@ -135294,7 +135441,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1935971456}
 --- !u!135 &163148447
@@ -151133,7 +151282,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1822587693}
 --- !u!135 &182223489
@@ -168561,7 +168712,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1790973227}
 --- !u!135 &205102156
@@ -172158,6 +172311,96 @@ Transform:
   m_Children: []
   m_Father: {fileID: 819059565}
   m_LocalEulerAnglesHint: {x: -89.99999, y: -29.999971, z: 0}
+--- !u!1 &210091171
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 210091172}
+  - component: {fileID: 210091174}
+  - component: {fileID: 210091173}
+  m_Layer: 0
+  m_Name: SM_Rocks_07
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &210091172
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 210091171}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 3.06, y: 3.06, z: 3.06}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 681145240}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &210091173
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 210091171}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 4985646477288952926, guid: 2677d9e54387c1b4d800836555a6c300, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &210091174
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 210091171}
+  m_Mesh: {fileID: -424553261651880561, guid: 2677d9e54387c1b4d800836555a6c300, type: 3}
 --- !u!1 &210219829
 GameObject:
   m_ObjectHideFlags: 0
@@ -184249,7 +184492,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1350857216}
 --- !u!135 &227361822
@@ -210024,7 +210269,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 204317903}
 --- !u!135 &258157614
@@ -214460,7 +214707,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1460969341}
 --- !u!135 &263344756
@@ -218729,7 +218978,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1064143123}
 --- !u!135 &268515797
@@ -223213,7 +223464,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1041095155}
 --- !u!135 &273940302
@@ -229621,7 +229874,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 482497203}
 --- !u!135 &281669287
@@ -238184,7 +238439,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 619708576}
 --- !u!135 &292834676
@@ -241256,7 +241513,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 50370717}
 --- !u!135 &296830125
@@ -244005,7 +244264,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 736017826}
 --- !u!135 &300705479
@@ -251247,7 +251508,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 999898450}
 --- !u!135 &308502863
@@ -258413,7 +258676,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1926667510}
 --- !u!135 &316270638
@@ -262886,6 +263151,96 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1189386190}
   m_LocalEulerAnglesHint: {x: -89.98021, y: -179.99998, z: 0}
+--- !u!1 &321027838
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 321027839}
+  - component: {fileID: 321027841}
+  - component: {fileID: 321027840}
+  m_Layer: 0
+  m_Name: SM_Rocks_09
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &321027839
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 321027838}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.09, y: 1.09, z: 1.09}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1291307671}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &321027840
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 321027838}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 5548046378554935941, guid: cbf3b0bad77b9904882fc1982d9926cc, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &321027841
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 321027838}
+  m_Mesh: {fileID: -4627201780074792067, guid: cbf3b0bad77b9904882fc1982d9926cc, type: 3}
 --- !u!1 &321076369
 GameObject:
   m_ObjectHideFlags: 0
@@ -268191,6 +268546,7 @@ GameObject:
   - component: {fileID: 327485454}
   - component: {fileID: 327485453}
   - component: {fileID: 327485452}
+  - component: {fileID: 327485458}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -268306,6 +268662,8 @@ RectTransform:
   m_Children:
   - {fileID: 1108695238}
   - {fileID: 1222296731}
+  - {fileID: 646283145}
+  - {fileID: 145772500}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -268313,6 +268671,20 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &327485458
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 327485451}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 030ac832f4204251a7941a5f6032523c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ControlsScreen
+  controlsPanel: {fileID: 646283144}
+  reader: {fileID: 11400000, guid: 2f7dcd2e15ae1d440957fb5fe3c6f17b, type: 2}
 --- !u!1 &327488795
 GameObject:
   m_ObjectHideFlags: 0
@@ -287450,7 +287822,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1538485428}
 --- !u!135 &351584769
@@ -291311,7 +291685,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 151528088}
 --- !u!135 &355771272
@@ -297343,7 +297719,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1177472542}
 --- !u!135 &362511952
@@ -298334,7 +298712,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 20272427}
 --- !u!135 &363641100
@@ -302347,7 +302727,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1098775098}
 --- !u!135 &367215550
@@ -331649,7 +332031,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 2068182450}
 --- !u!135 &402695887
@@ -333583,7 +333967,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 436059288}
 --- !u!135 &404459844
@@ -334733,6 +335119,38 @@ SkinnedMeshRenderer:
     m_Center: {x: -0.012043092, y: 0.0002713105, z: 0.00031690864}
     m_Extent: {x: 0.00032655522, y: 0.00007199772, z: 0.00013225235}
   m_DirtyAABB: 0
+--- !u!1 &406515570
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 406515571}
+  m_Layer: 0
+  m_Name: ScaledRock (5)(Clone) (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &406515571
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 406515570}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.034277048, y: 0.39406857, z: -0.004472881, w: 0.9184307}
+  m_LocalPosition: {x: -14.3, y: -0.3, z: 9997}
+  m_LocalScale: {x: 3.8505416, y: 2.6800513, z: 3.8505416}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2069638726}
+  m_Father: {fileID: 1313930122}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &406588306
 GameObject:
   m_ObjectHideFlags: 0
@@ -335566,7 +335984,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1018004197}
 --- !u!135 &407624563
@@ -342562,7 +342982,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1164086336}
 --- !u!135 &417233873
@@ -347037,7 +347459,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 425261637}
 --- !u!135 &424217915
@@ -366295,7 +366719,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 734772873}
 --- !u!135 &451104741
@@ -400121,7 +400547,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1487243993}
 --- !u!135 &493215450
@@ -400857,7 +401285,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 2092021392}
 --- !u!135 &494172997
@@ -412129,7 +412559,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1119431154}
 --- !u!135 &508554825
@@ -423369,7 +423801,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 474031170}
 --- !u!135 &522458523
@@ -426532,7 +426966,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 132335055}
 --- !u!135 &525732572
@@ -430679,7 +431115,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1404857691}
 --- !u!135 &531207298
@@ -433030,7 +433468,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1561046053}
 --- !u!135 &533685317
@@ -458335,7 +458775,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 999549089}
 --- !u!135 &564302806
@@ -465691,7 +466133,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1198471082}
 --- !u!135 &574956893
@@ -468373,7 +468817,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 384992880}
 --- !u!135 &578793316
@@ -469019,7 +469465,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1002860272}
 --- !u!135 &579268897
@@ -469821,7 +470269,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 911159870}
 --- !u!135 &580652971
@@ -489265,7 +489715,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 131185444}
 --- !u!135 &607820976
@@ -497660,7 +498112,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1323431727}
 --- !u!135 &616797817
@@ -503330,7 +503784,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 442102417}
 --- !u!135 &622316617
@@ -506890,7 +507346,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1110805810}
 --- !u!135 &626942136
@@ -521869,6 +522327,83 @@ Transform:
   - {fileID: 1638843806}
   m_Father: {fileID: 71970642}
   m_LocalEulerAnglesHint: {x: -89.98021, y: -179.99998, z: 0}
+--- !u!1 &646283144
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 646283145}
+  - component: {fileID: 646283147}
+  - component: {fileID: 646283146}
+  m_Layer: 5
+  m_Name: Controls
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &646283145
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 646283144}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1927832106}
+  - {fileID: 1846233055}
+  m_Father: {fileID: 327485457}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 594, y: 325}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &646283146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 646283144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: -1281508352, guid: ae02f4bd5d79d46fabb1a472f5d31e90, type: 3}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &646283147
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 646283144}
+  m_CullTransparentMesh: 1
 --- !u!1 &646295594
 GameObject:
   m_ObjectHideFlags: 0
@@ -524146,7 +524681,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1832236205}
 --- !u!135 &648786773
@@ -525775,7 +526312,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1144963969}
 --- !u!135 &651329949
@@ -544612,7 +545151,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 2042140064}
 --- !u!135 &674834011
@@ -545852,6 +546393,96 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 676011077}
+  m_Mesh: {fileID: 2183458231789582758, guid: 9452232cc6ad8fa40aca80b7e5efc95d, type: 3}
+--- !u!1 &676085236
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 676085237}
+  - component: {fileID: 676085239}
+  - component: {fileID: 676085238}
+  m_Layer: 0
+  m_Name: SM_Rocks_05
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &676085237
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 676085236}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.36, y: 1.36, z: 1.36}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1520300306}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &676085238
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 676085236}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 8982545931091694010, guid: 9452232cc6ad8fa40aca80b7e5efc95d, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &676085239
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 676085236}
   m_Mesh: {fileID: 2183458231789582758, guid: 9452232cc6ad8fa40aca80b7e5efc95d, type: 3}
 --- !u!1 &676212981
 GameObject:
@@ -548144,7 +548775,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1591740164}
 --- !u!135 &679173682
@@ -550029,6 +550662,38 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1237235590}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &681145239
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 681145240}
+  m_Layer: 0
+  m_Name: ScaledRock (7)(Clone) (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &681145240
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 681145239}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.14467879, y: 0.9607428, z: 0.08151448, w: 0.22225414}
+  m_LocalPosition: {x: -14.2, y: -0.5, z: 10000.3}
+  m_LocalScale: {x: 3.3447545, y: 4.2930846, z: 3.3447545}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 210091172}
+  m_Father: {fileID: 1313930122}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &681183652
 GameObject:
@@ -552651,7 +553316,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 703522318}
 --- !u!135 &683975348
@@ -554362,7 +555029,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1245048566}
 --- !u!135 &687721742
@@ -564081,7 +564750,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1785827603}
 --- !u!135 &699262748
@@ -564357,7 +565028,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 5
   maxDistance: 2
-  perfectThreshold: 0.9
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   slashTransform: {fileID: 777875951}
 --- !u!135 &699742580
@@ -582892,7 +583565,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 840442633}
 --- !u!135 &719357452
@@ -587059,7 +587734,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 333882627}
 --- !u!135 &724875856
@@ -587362,7 +588039,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 60157015}
 --- !u!135 &725079336
@@ -607237,7 +607916,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1909628979}
 --- !u!135 &750594711
@@ -609573,7 +610254,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1242711482}
 --- !u!135 &753161058
@@ -633322,7 +634005,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 2082550792}
 --- !u!135 &783279886
@@ -637447,7 +638132,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1919328134}
 --- !u!135 &788659754
@@ -641631,7 +642318,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 2120274039}
 --- !u!135 &794423707
@@ -641709,6 +642398,96 @@ Transform:
   - {fileID: 1365467554}
   m_Father: {fileID: 1313930122}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &794684918
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 794684919}
+  - component: {fileID: 794684921}
+  - component: {fileID: 794684920}
+  m_Layer: 0
+  m_Name: SM_Rocks_06
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &794684919
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 794684918}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 6.39, y: 6.39, z: 6.39}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1938486851}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &794684920
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 794684918}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 6344174401284780297, guid: b9345a3ca075e5f40a66e72cf7a85ae9, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &794684921
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 794684918}
+  m_Mesh: {fileID: -261670081532067041, guid: b9345a3ca075e5f40a66e72cf7a85ae9, type: 3}
 --- !u!1 &795294399
 GameObject:
   m_ObjectHideFlags: 0
@@ -642249,7 +643028,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1758769070}
 --- !u!135 &796571066
@@ -643831,7 +644612,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1433125918}
 --- !u!135 &798489608
@@ -645095,7 +645878,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 926696534}
 --- !u!135 &800414870
@@ -657049,7 +657834,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1487513012}
 --- !u!135 &813053644
@@ -667998,7 +668785,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1483839558}
 --- !u!135 &826645314
@@ -668286,6 +669075,38 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1198740519}
   m_LocalEulerAnglesHint: {x: -89.98021, y: -179.99998, z: 0}
+--- !u!1 &826974534
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 826974535}
+  m_Layer: 0
+  m_Name: ScaledRock (4)(Clone) (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &826974535
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 826974534}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.046785332, y: 0.90360326, z: 0.14749828, w: -0.39944538}
+  m_LocalPosition: {x: -14.4, y: 0.4, z: 9994.3}
+  m_LocalScale: {x: 4.2209163, y: 3.6156898, z: 4.2209163}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2126811284}
+  m_Father: {fileID: 1313930122}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &826997921
 GameObject:
   m_ObjectHideFlags: 0
@@ -671273,7 +672094,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 2111975099}
 --- !u!135 &830217383
@@ -679558,7 +680381,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 761499118}
 --- !u!135 &840936737
@@ -691371,7 +692196,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 817188548}
 --- !u!135 &857769546
@@ -697240,7 +698067,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1898385585}
 --- !u!135 &865999156
@@ -704190,7 +705019,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 2107087727}
 --- !u!135 &873847376
@@ -704956,7 +705787,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1281210396}
 --- !u!135 &874549222
@@ -711541,7 +712374,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 341849736}
 --- !u!135 &881636242
@@ -715318,7 +716153,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1249487919}
 --- !u!135 &885521267
@@ -722744,7 +723581,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1214438431}
 --- !u!135 &895256470
@@ -725277,7 +726116,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1592668693}
 --- !u!135 &897224924
@@ -725962,7 +726803,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 809013423}
 --- !u!135 &897908203
@@ -727919,7 +728762,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1053746378}
 --- !u!135 &899334816
@@ -728943,6 +729788,96 @@ Transform:
   m_Children: []
   m_Father: {fileID: 732028721}
   m_LocalEulerAnglesHint: {x: -89.99999, y: 120.00001, z: 0}
+--- !u!1 &900427961
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 900427962}
+  - component: {fileID: 900427964}
+  - component: {fileID: 900427963}
+  m_Layer: 0
+  m_Name: SM_Rocks_03
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &900427962
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900427961}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.3, y: 1.3, z: 1.3}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1078770500}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &900427963
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900427961}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: -151348275387265417, guid: 0e7903d1f997cc645bad3674ffab5d1b, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &900427964
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900427961}
+  m_Mesh: {fileID: 6929818673498667356, guid: 0e7903d1f997cc645bad3674ffab5d1b, type: 3}
 --- !u!1 &900581201
 GameObject:
   m_ObjectHideFlags: 0
@@ -742721,7 +743656,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1834429765}
 --- !u!135 &917252086
@@ -770547,7 +771484,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1032485844}
 --- !u!135 &952035058
@@ -770908,7 +771847,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 2032655160}
 --- !u!135 &952338644
@@ -776308,7 +777249,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1619170280}
 --- !u!135 &957661368
@@ -777784,7 +778727,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1355358954}
 --- !u!135 &959724794
@@ -780107,6 +781052,38 @@ SkinnedMeshRenderer:
     m_Center: {x: -0.0119999945, y: 0, z: 0}
     m_Extent: {x: 0.44999993, y: 0.44999987, z: 0.4499998}
   m_DirtyAABB: 0
+--- !u!1 &961596831
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 961596832}
+  m_Layer: 0
+  m_Name: ScaledRock (2)(Clone) (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &961596832
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 961596831}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.040946607, y: 0.52062255, z: -0.10624184, w: 0.8461609}
+  m_LocalPosition: {x: -12.9, y: -0.4, z: 9991.2}
+  m_LocalScale: {x: 3.8225882, y: 2.245987, z: 3.8225882}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1576273911}
+  m_Father: {fileID: 1313930122}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &961743620
 GameObject:
   m_ObjectHideFlags: 0
@@ -788341,7 +789318,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1120793842}
 --- !u!135 &972754827
@@ -802312,7 +803291,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1932420625}
 --- !u!135 &989915786
@@ -810025,7 +811006,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1652563894}
 --- !u!135 &999194563
@@ -820006,7 +820989,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 585475446}
 --- !u!135 &1010185067
@@ -827439,7 +828424,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 978889134}
 --- !u!135 &1018220645
@@ -829831,7 +830818,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1779235987}
 --- !u!135 &1021895198
@@ -830593,7 +831582,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 2125186714}
 --- !u!135 &1023493580
@@ -832447,7 +833438,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 682548157}
 --- !u!135 &1025969688
@@ -835831,7 +836824,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 780921131}
 --- !u!135 &1028888293
@@ -842895,7 +843890,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1294854996}
 --- !u!135 &1037169223
@@ -843998,7 +844995,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1307999114}
 --- !u!135 &1038208732
@@ -847887,7 +848886,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 809950036}
 --- !u!135 &1043335461
@@ -850016,7 +851017,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 339158789}
 --- !u!135 &1045748632
@@ -850592,7 +851595,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 290965661}
 --- !u!135 &1046512152
@@ -858941,7 +859946,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 226037400}
 --- !u!135 &1057634151
@@ -861463,7 +862470,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 760507380}
 --- !u!135 &1060198732
@@ -863045,7 +864054,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1441441366}
 --- !u!135 &1062355441
@@ -863196,7 +864207,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1572064126}
 --- !u!135 &1062370771
@@ -871439,7 +872452,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 876222617}
 --- !u!135 &1071643684
@@ -876900,6 +877915,38 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2125329699}
+  m_Father: {fileID: 1313930122}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1078770499
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1078770500}
+  m_Layer: 0
+  m_Name: ScaledRock (3)(Clone) (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1078770500
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1078770499}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.010069396, y: 0.98108554, z: 0.014930163, w: -0.19273527}
+  m_LocalPosition: {x: 13.3, y: 0.4, z: 9988.3}
+  m_LocalScale: {x: 3.6809542, y: 3.1853857, z: 3.6809542}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 900427962}
   m_Father: {fileID: 1313930122}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1078922729
@@ -892055,7 +893102,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1400641397}
 --- !u!135 &1098669310
@@ -894303,7 +895352,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 304016895}
 --- !u!135 &1102030156
@@ -918735,7 +919786,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1401032059}
 --- !u!135 &1131976494
@@ -925954,7 +927007,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1856482238}
 --- !u!135 &1142460175
@@ -931790,7 +932845,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 21496135}
 --- !u!135 &1149572168
@@ -943432,7 +944489,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 380210741}
 --- !u!135 &1163895006
@@ -945923,7 +946982,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 398702660}
 --- !u!135 &1166760801
@@ -947157,7 +948218,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1826084720}
 --- !u!135 &1168586561
@@ -950206,7 +951269,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1521969947}
 --- !u!135 &1173375910
@@ -959090,7 +960155,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 466539231}
 --- !u!135 &1186288464
@@ -960394,7 +961461,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 310271822}
 --- !u!135 &1188076912
@@ -960908,7 +961977,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1312098400}
 --- !u!135 &1188503738
@@ -962137,7 +963208,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 621584207}
 --- !u!135 &1189782785
@@ -991882,7 +992955,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1510089075}
 --- !u!135 &1226009242
@@ -992249,7 +993324,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 465031114}
 --- !u!135 &1226187216
@@ -999315,7 +1000392,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1485542315}
 --- !u!135 &1236410892
@@ -1007114,7 +1008193,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 551860404}
 --- !u!135 &1246641673
@@ -1041377,6 +1042458,38 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1291283259}
   m_Mesh: {fileID: -424553261651880561, guid: 2677d9e54387c1b4d800836555a6c300, type: 3}
+--- !u!1 &1291307670
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1291307671}
+  m_Layer: 0
+  m_Name: ScaledRock (9)(Clone) (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1291307671
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1291307670}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.04300437, y: 0.30559203, z: 0.06884611, w: -0.94869614}
+  m_LocalPosition: {x: 13.1, y: 0.2, z: 9999.6}
+  m_LocalScale: {x: 3.2404346, y: 2.3213468, z: 3.2404346}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 321027839}
+  m_Father: {fileID: 1313930122}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1291333337
 GameObject:
   m_ObjectHideFlags: 0
@@ -1054127,7 +1055240,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 829636029}
 --- !u!135 &1308482785
@@ -1065471,6 +1066586,16 @@ Transform:
   - {fileID: 1725601995}
   - {fileID: 338454870}
   - {fileID: 2097461024}
+  - {fileID: 1078770500}
+  - {fileID: 961596832}
+  - {fileID: 133062545}
+  - {fileID: 826974535}
+  - {fileID: 1685103711}
+  - {fileID: 406515571}
+  - {fileID: 1520300306}
+  - {fileID: 681145240}
+  - {fileID: 1291307671}
+  - {fileID: 1938486851}
   - {fileID: 1106097069}
   - {fileID: 1512313847}
   - {fileID: 1379492811}
@@ -1072529,7 +1073654,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 2019676501}
 --- !u!135 &1321684181
@@ -1082193,7 +1083320,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1168554659}
 --- !u!135 &1333717131
@@ -1089479,7 +1090608,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1846123804}
 --- !u!135 &1341928941
@@ -1092555,7 +1093686,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 765601934}
 --- !u!135 &1346755354
@@ -1093018,7 +1094151,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 982372756}
 --- !u!135 &1347089171
@@ -1099984,7 +1101119,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1010612530}
 --- !u!135 &1354484772
@@ -1106360,7 +1107497,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 492146472}
 --- !u!135 &1361383954
@@ -1108248,6 +1109387,96 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1384629450}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1364251164
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1364251165}
+  - component: {fileID: 1364251167}
+  - component: {fileID: 1364251166}
+  m_Layer: 0
+  m_Name: SM_Rocks_01
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1364251165
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1364251164}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 5, y: 5, z: 5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1685103711}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &1364251166
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1364251164}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 7549781418554286500, guid: 3a36df0c3c359b44598ca9d9cfe55bd4, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1364251167
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1364251164}
+  m_Mesh: {fileID: 7164540556213919397, guid: 3a36df0c3c359b44598ca9d9cfe55bd4, type: 3}
 --- !u!1 &1364309587
 GameObject:
   m_ObjectHideFlags: 0
@@ -1113093,7 +1114322,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1916420842}
 --- !u!135 &1371050938
@@ -1127867,7 +1129098,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 503038873}
 --- !u!135 &1389715577
@@ -1132904,7 +1134137,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 746247336}
 --- !u!135 &1396108724
@@ -1135872,7 +1137107,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1360986490}
 --- !u!135 &1399328009
@@ -1142620,7 +1143857,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1455624836}
 --- !u!135 &1408434319
@@ -1150228,7 +1151467,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 51317146}
 --- !u!135 &1416618535
@@ -1162603,7 +1163844,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: -0.078459024, y: 0, z: 0, w: 0.99691737}
   m_LocalPosition: {x: 0, y: 780.17163, z: 4928.442}
-  m_LocalScale: {x: 2.5, y: 1, z: 1000}
+  m_LocalScale: {x: 2.5, y: 1, z: 1320.8999}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1179970,7 +1181211,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 528400405}
 --- !u!135 &1452212262
@@ -1197504,7 +1198747,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1770847433}
 --- !u!135 &1472757608
@@ -1199531,7 +1200776,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1949549911}
 --- !u!135 &1475232971
@@ -1204917,7 +1206164,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1302797410}
 --- !u!135 &1480850582
@@ -1216660,7 +1217909,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1779807889}
 --- !u!135 &1492335782
@@ -1230342,7 +1231593,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1590537733}
 --- !u!135 &1508561856
@@ -1230613,7 +1231866,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1062676175}
 --- !u!135 &1508884036
@@ -1232885,7 +1234140,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 800952320}
 --- !u!135 &1511749932
@@ -1239064,7 +1240321,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1571597881}
 --- !u!135 &1517541415
@@ -1241458,6 +1242717,38 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1831755387}
   m_LocalEulerAnglesHint: {x: -89.98021, y: -179.99998, z: 0}
+--- !u!1 &1520300305
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1520300306}
+  m_Layer: 0
+  m_Name: ScaledRock (5)(Clone) (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1520300306
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1520300305}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.08130212, y: 0.24919754, z: 0.013423834, w: 0.96494067}
+  m_LocalPosition: {x: 14.3, y: -0.1, z: 9996.5}
+  m_LocalScale: {x: 4.6430035, y: 2.5325966, z: 4.6430035}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 676085237}
+  m_Father: {fileID: 1313930122}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1520329487
 GameObject:
   m_ObjectHideFlags: 0
@@ -1244675,7 +1245966,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 284866478}
 --- !u!135 &1523541351
@@ -1245350,7 +1246643,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 229761792}
 --- !u!135 &1524317495
@@ -1275853,7 +1277148,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1658666969}
 --- !u!135 &1561582242
@@ -1277339,7 +1278636,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1242249952}
 --- !u!135 &1563554654
@@ -1287182,6 +1288481,96 @@ Transform:
   - {fileID: 1710657720}
   m_Father: {fileID: 1313930122}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1576273910
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1576273911}
+  - component: {fileID: 1576273913}
+  - component: {fileID: 1576273912}
+  m_Layer: 0
+  m_Name: SM_Rocks_02
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1576273911
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1576273910}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 3, y: 3, z: 3}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 961596832}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &1576273912
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1576273910}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: -3925548308100557738, guid: 9813fad1fa6eee1409adfe66ffff8a11, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1576273913
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1576273910}
+  m_Mesh: {fileID: -3125117960378858754, guid: 9813fad1fa6eee1409adfe66ffff8a11, type: 3}
 --- !u!1 &1576308138
 GameObject:
   m_ObjectHideFlags: 0
@@ -1292040,7 +1293429,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1678439763}
 --- !u!135 &1582206326
@@ -1297466,7 +1298857,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1639279259}
 --- !u!135 &1588420531
@@ -1298483,7 +1299876,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 204419575}
 --- !u!135 &1590079753
@@ -1304399,7 +1305794,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 140405045}
 --- !u!135 &1594636657
@@ -1318378,7 +1319775,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1144077496}
 --- !u!135 &1612472453
@@ -1319789,7 +1321188,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 628479087}
 --- !u!135 &1613585656
@@ -1321114,7 +1322515,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1680444804}
 --- !u!135 &1615634439
@@ -1326061,7 +1327464,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 2100554030}
 --- !u!135 &1621783310
@@ -1335444,7 +1336849,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 283550485}
 --- !u!135 &1633992614
@@ -1362442,7 +1363849,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1215916681}
 --- !u!135 &1666228977
@@ -1378647,6 +1380056,38 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1685050748}
   m_Mesh: {fileID: 2148564964219237436, guid: 72265316621dece4681e00919261da6e, type: 3}
+--- !u!1 &1685103710
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1685103711}
+  m_Layer: 0
+  m_Name: ScaledRock (1)(Clone) (2)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1685103711
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1685103710}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.042767268, y: 0.57960695, z: -0.052233025, w: -0.81209517}
+  m_LocalPosition: {x: 13.6, y: -0.1, z: 9994.3}
+  m_LocalScale: {x: 4.1036186, y: 2.3435879, z: 4.1036186}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1364251165}
+  m_Father: {fileID: 1313930122}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1685250283
 GameObject:
   m_ObjectHideFlags: 0
@@ -1389265,7 +1390706,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 377451958}
 --- !u!135 &1698674546
@@ -1396770,7 +1398213,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 361872216}
 --- !u!135 &1706038741
@@ -1405622,7 +1407067,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1647623482}
 --- !u!135 &1716760119
@@ -1407404,7 +1408851,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 771547640}
 --- !u!135 &1719472193
@@ -1411904,6 +1413353,96 @@ Transform:
   m_Children: []
   m_Father: {fileID: 177780802}
   m_LocalEulerAnglesHint: {x: -89.98021, y: -179.99998, z: 0}
+--- !u!1 &1725777217
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1725777218}
+  - component: {fileID: 1725777220}
+  - component: {fileID: 1725777219}
+  m_Layer: 0
+  m_Name: SM_Rocks_01
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1725777218
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1725777217}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 5, y: 5, z: 5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 133062545}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &1725777219
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1725777217}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 7549781418554286500, guid: 3a36df0c3c359b44598ca9d9cfe55bd4, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1725777220
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1725777217}
+  m_Mesh: {fileID: 7164540556213919397, guid: 3a36df0c3c359b44598ca9d9cfe55bd4, type: 3}
 --- !u!1 &1725788698
 GameObject:
   m_ObjectHideFlags: 0
@@ -1413829,7 +1415368,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1063148495}
 --- !u!135 &1727841158
@@ -1418316,7 +1419857,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1160177410}
 --- !u!135 &1733401838
@@ -1427632,7 +1429175,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 709094448}
 --- !u!135 &1744844995
@@ -1435105,7 +1436650,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1956284358}
 --- !u!135 &1754675636
@@ -1446834,7 +1448381,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1851025105}
 --- !u!135 &1769662330
@@ -1446953,7 +1448502,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 634887354}
 --- !u!135 &1769719666
@@ -1469594,7 +1471145,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1316647428}
 --- !u!135 &1797132545
@@ -1472983,7 +1474536,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 628357395}
 --- !u!135 &1801978248
@@ -1473856,7 +1475411,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1056281109}
 --- !u!135 &1803064999
@@ -1479036,7 +1480593,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 2124709444}
 --- !u!135 &1808532096
@@ -1482196,7 +1483755,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1507730570}
 --- !u!135 &1811952021
@@ -1482652,7 +1484213,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 434217868}
 --- !u!135 &1812556856
@@ -1492241,7 +1493804,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 882856258}
 --- !u!135 &1825841147
@@ -1497165,7 +1498730,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1639404415}
 --- !u!135 &1831263332
@@ -1506614,7 +1508181,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1001262910}
 --- !u!135 &1841962606
@@ -1509721,6 +1511290,154 @@ Transform:
   m_Children: []
   m_Father: {fileID: 990657259}
   m_LocalEulerAnglesHint: {x: -89.99999, y: -149.99994, z: 0}
+--- !u!1 &1846233054
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1846233055}
+  - component: {fileID: 1846233057}
+  - component: {fileID: 1846233056}
+  m_Layer: 5
+  m_Name: Text
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1846233055
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1846233054}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0.8, y: 0.8, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 646283145}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 25.000008}
+  m_SizeDelta: {x: 200, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1846233056
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1846233054}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: 'Use A/D to move left and right
+
+    Left click and drag to attack enemies
+
+    Left
+    click to stab enemies
+
+
+    Higher accuracy gives better speed!
+
+    Click to
+    continue'
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 1d29ab24b240b423186ecb4fc34ca3a9, type: 2}
+  m_sharedMaterial: {fileID: -8095874603541933260, guid: 1d29ab24b240b423186ecb4fc34ca3a9, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 24
+  m_fontSizeBase: 24
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: -129.29666, y: 0, z: -126.453125, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1846233057
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1846233054}
+  m_CullTransparentMesh: 1
 --- !u!1 &1846285788
 GameObject:
   m_ObjectHideFlags: 0
@@ -1514473,7 +1516190,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 489623700}
 --- !u!135 &1851657493
@@ -1520776,7 +1522495,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 190204439}
 --- !u!135 &1860331955
@@ -1522743,7 +1524464,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1564785635}
 --- !u!135 &1862206080
@@ -1529357,7 +1531080,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1579122543}
 --- !u!135 &1870373931
@@ -1530510,7 +1532235,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 675554150}
 --- !u!135 &1871375682
@@ -1547726,7 +1549453,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 36666429}
 --- !u!135 &1891894351
@@ -1555374,7 +1557103,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1367207777}
 --- !u!135 &1900293971
@@ -1555860,7 +1557591,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1854612773}
 --- !u!135 &1900709549
@@ -1556697,7 +1558430,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1680854800}
 --- !u!135 &1901793536
@@ -1557522,7 +1559257,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 730535140}
 --- !u!135 &1903065293
@@ -1558420,11 +1560157,10 @@ MonoBehaviour:
   windowLength: 1
   missPenalty: 5
   cooldown: 0.1
-  reachTime: 0.3
+  reachTime: 0.8
   extraWidth: 0.75
   extraHeight: 2.5
   strokeThreshold: 0.04
-  maxStrokeCurviness: 0.6
   strokeSampleSpacing: 4
   circleAnchor: {x: 0.5, y: 0.75}
   circleRadius: 0.16
@@ -1558433,6 +1560169,11 @@ MonoBehaviour:
   sparkLifetime: 0.3
   sparkSize: {x: 9, y: 18}
   sparkSpacing: 9
+  perfectFeedback: {fileID: 2840546374846432400, guid: 7e3a5575b121c486db895e6ba6272de8, type: 3}
+  greatFeedback: {fileID: 2645843047375473634, guid: 2e764aa916fd744d5a95a5e61ff3a93a, type: 3}
+  okayFeedback: {fileID: 7364354019645233159, guid: ed3a4c340dc5f4c49a3799e43cd920e1, type: 3}
+  poorFeedback: {fileID: 5331641676320415258, guid: 78b5a2443b87f4e2d8068a7a8822aede, type: 3}
+  missFeedback: {fileID: 4348834732709422205, guid: 6cd9960cd426044de87a197101018912, type: 3}
   flickThreshold: 0.8
   flickRearm: 0.35
   inputBuffer: 0.15
@@ -1558571,6 +1560312,7 @@ MonoBehaviour:
   deathSound: {fileID: 11400000, guid: ef232d9b0320b4b0697d0484a926cdfb, type: 2}
   restartOnDeath: 1
   restartDelay: 2
+  deathPanel: {fileID: 145772499}
 --- !u!1 &1904230993
 GameObject:
   m_ObjectHideFlags: 0
@@ -1577946,6 +1579688,143 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1927773679}
   m_Mesh: {fileID: 6929818673498667356, guid: 0e7903d1f997cc645bad3674ffab5d1b, type: 3}
+--- !u!1 &1927832105
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1927832106}
+  - component: {fileID: 1927832108}
+  - component: {fileID: 1927832107}
+  m_Layer: 5
+  m_Name: Title
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1927832106
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1927832105}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 646283145}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -1, y: 89}
+  m_SizeDelta: {x: 200, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1927832107
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1927832105}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: Controls
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 67d7993e893734614973f1ab1a4b82d9, type: 2}
+  m_sharedMaterial: {fileID: 7567015083272962488, guid: 67d7993e893734614973f1ab1a4b82d9, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 50
+  m_fontSizeBase: 50
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1927832108
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1927832105}
+  m_CullTransparentMesh: 1
 --- !u!1 &1927883724
 GameObject:
   m_ObjectHideFlags: 0
@@ -1584560,6 +1586439,143 @@ Transform:
   - {fileID: 1818552898}
   m_Father: {fileID: 1313930122}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1935954049
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1935954050}
+  - component: {fileID: 1935954052}
+  - component: {fileID: 1935954051}
+  m_Layer: 5
+  m_Name: Title
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1935954050
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1935954049}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 145772500}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: -17, y: 78}
+  m_SizeDelta: {x: 200, y: 50}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1935954051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1935954049}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: Trapped Forever!
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 67d7993e893734614973f1ab1a4b82d9, type: 2}
+  m_sharedMaterial: {fileID: 7567015083272962488, guid: 67d7993e893734614973f1ab1a4b82d9, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4287868623
+  m_fontColor: {r: 0.8113208, g: 0.68074924, b: 0.5778747, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 70
+  m_fontSizeBase: 70
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 1
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 256
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: -115.38307, y: 0, z: -160.73451, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1935954052
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1935954049}
+  m_CullTransparentMesh: 1
 --- !u!1 &1935971455
 GameObject:
   m_ObjectHideFlags: 0
@@ -1586419,6 +1588435,38 @@ Transform:
   m_Children: []
   m_Father: {fileID: 1260702115}
   m_LocalEulerAnglesHint: {x: 11.528624, y: 3.3530319, z: 16.338577}
+--- !u!1 &1938486850
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1938486851}
+  m_Layer: 0
+  m_Name: ScaledRock (6)(Clone) (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1938486851
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1938486850}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0.1493955, y: 0.9322399, z: -0.07831334, w: -0.32012022}
+  m_LocalPosition: {x: -13, y: 0.2, z: 10003.6}
+  m_LocalScale: {x: 4.221538, y: 3.8738632, z: 4.221538}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 794684919}
+  m_Father: {fileID: 1313930122}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1938508146
 GameObject:
   m_ObjectHideFlags: 0
@@ -1610364,7 +1612412,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1536860315}
 --- !u!135 &1964590477
@@ -1617243,7 +1619293,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 807926486}
 --- !u!135 &1974104479
@@ -1627893,7 +1629945,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 597171484}
 --- !u!135 &1985912467
@@ -1634136,7 +1636190,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 46164888}
 --- !u!135 &1993878696
@@ -1638942,7 +1640998,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1538083493}
 --- !u!135 &2000888576
@@ -1658312,7 +1660370,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1264269112}
 --- !u!135 &2024953823
@@ -1659204,7 +1661264,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 269522920}
 --- !u!135 &2025739292
@@ -1661825,7 +1663887,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1968198333}
 --- !u!135 &2028544709
@@ -1685677,7 +1687741,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 209632775}
 --- !u!135 &2058034252
@@ -1695664,6 +1697730,96 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2069521963}
   m_Mesh: {fileID: -4627201780074792067, guid: cbf3b0bad77b9904882fc1982d9926cc, type: 3}
+--- !u!1 &2069638725
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2069638726}
+  - component: {fileID: 2069638728}
+  - component: {fileID: 2069638727}
+  m_Layer: 0
+  m_Name: SM_Rocks_05
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2069638726
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2069638725}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1.36, y: 1.36, z: 1.36}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 406515571}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &2069638727
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2069638725}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 8982545931091694010, guid: 9452232cc6ad8fa40aca80b7e5efc95d, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &2069638728
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2069638725}
+  m_Mesh: {fileID: 2183458231789582758, guid: 9452232cc6ad8fa40aca80b7e5efc95d, type: 3}
 --- !u!1 &2069662856
 GameObject:
   m_ObjectHideFlags: 0
@@ -1712993,7 +1715149,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1635219307}
 --- !u!135 &2092352034
@@ -1725426,7 +1727584,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 114991142}
 --- !u!135 &2108194909
@@ -1727367,7 +1729527,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1775109502}
 --- !u!135 &2110085156
@@ -1740849,6 +1743011,96 @@ Transform:
   m_Children: []
   m_Father: {fileID: 481886558}
   m_LocalEulerAnglesHint: {x: -89.99999, y: 0.000013501328, z: 0}
+--- !u!1 &2126811283
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2126811284}
+  - component: {fileID: 2126811286}
+  - component: {fileID: 2126811285}
+  m_Layer: 0
+  m_Name: SM_Rocks_04
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2126811284
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2126811283}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 826974535}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!23 &2126811285
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2126811283}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 6029405529132187968, guid: 2767b4c56e91d1e4695c7429b1d379b9, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &2126811286
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2126811283}
+  m_Mesh: {fileID: -5918248661747335646, guid: 2767b4c56e91d1e4695c7429b1d379b9, type: 3}
 --- !u!1 &2126923495
 GameObject:
   m_ObjectHideFlags: 0
@@ -1742437,7 +1744689,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 582572183}
 --- !u!135 &2128371813
@@ -1748317,7 +1750571,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 1928367241}
 --- !u!135 &2135264263
@@ -1755182,7 +1757438,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 2035457669}
 --- !u!135 &2146201414
@@ -1755643,7 +1757901,9 @@ MonoBehaviour:
   particleColor: {r: 1, g: 0.8, b: 0.3, a: 0.9}
   baseSpeedGain: 10
   maxDistance: 2
-  perfectThreshold: 0
+  perfectAccuracy: 0.85
+  greatAccuracy: 0.65
+  okayAccuracy: 0.45
   deathsound: {fileID: 0}
   pierceTransform: {fileID: 63588067}
 --- !u!135 &2146660109

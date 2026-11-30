@@ -17,7 +17,7 @@ public class PlayerAttack : MonoBehaviour, IBoostable
     [Header("Hit Range")]
     [Tooltip("Hits reach this many seconds ahead at your current speed, so enemies die in front of you where you can see it.")]
     [SerializeField] float reachTime = 0.8f;
-    [Tooltip("Extra width (units) added to the hitbox on each side.")]
+    [Tooltip("Extra sideways reach (units) on each side. An enemy's centre must be within the hitbox width plus this.")]
     [SerializeField] float extraWidth = 0.75f;
     [Tooltip("Extra height (units) added to the top of the hitbox, for enemies above you.")]
     [SerializeField] float extraHeight = 3.5f;
@@ -25,8 +25,6 @@ public class PlayerAttack : MonoBehaviour, IBoostable
     [Header("Drawn stroke (mouse)")]
     [Tooltip("Shortest stroke (as a fraction of screen height) that counts as a slash. Shorter = stab.")]
     [SerializeField, Range(0.005f, 0.2f)] float strokeThreshold = 0.04f;
-    [Tooltip("How curvy a stroke can be and still count (0 = perfectly straight, 1 = a circle). Above this it fizzles.")]
-    [SerializeField, Range(0f, 1f)] float maxStrokeCurviness = 0.6f;
     [Tooltip("Ignore cursor movement smaller than this (pixels) when recording the stroke.")]
     [SerializeField] float strokeSampleSpacing = 4f;
 
@@ -41,6 +39,13 @@ public class PlayerAttack : MonoBehaviour, IBoostable
     [SerializeField] Vector2 sparkSize = new Vector2(14f, 26f);
     [Tooltip("Pixels between sparks.")]
     [SerializeField] float sparkSpacing = 7f;
+
+    [Header("Accuracy Feedback (particle effects)")]
+    [SerializeField] GameObject perfectFeedback;
+    [SerializeField] GameObject greatFeedback;
+    [SerializeField] GameObject okayFeedback;
+    [SerializeField] GameObject poorFeedback;
+    [SerializeField] GameObject missFeedback;
 
     [Header("Flick (gamepad right stick)")]
     [SerializeField, Range(0f, 1f)] float flickThreshold = 0.8f;
@@ -61,6 +66,8 @@ public class PlayerAttack : MonoBehaviour, IBoostable
     private Vector2 strokeOffset;
     private readonly List<Vector2> strokePoints = new List<Vector2>();
     private CursorSparks sparks;
+    private GameObject lastFeedback;
+    private Vector3 lastHitPoint;
     private bool stickArmed = true;
 
     private bool hasBuffered;
@@ -111,9 +118,8 @@ public class PlayerAttack : MonoBehaviour, IBoostable
         strokeActive = false;
         ReadStrokeMovement();
 
-        Vector2? dir = ClassifyStroke(strokePoints, StrokeThresholdPixels, maxStrokeCurviness, out _, out _);
-        Sparks.End(flash: dir.HasValue);
-        if (dir.HasValue) RequestAttack(dir.Value);
+        Sparks.End(flash: true);
+        RequestAttack(ClassifyStroke(strokePoints, StrokeThresholdPixels));
     }
 
     private void Update()
@@ -199,21 +205,14 @@ public class PlayerAttack : MonoBehaviour, IBoostable
             strokePoints.Add(point);
     }
 
-    public static Vector2? ClassifyStroke(IReadOnlyList<Vector2> points, float minLength, float maxCurviness, out float length, out float curviness)
+    public static Vector2 ClassifyStroke(IReadOnlyList<Vector2> points, float minLength)
     {
-        length = 0f;
-        curviness = 0f;
         if (points == null || points.Count < 2) return Stab;
 
         Vector2 mean = Mean(points);
         (float varianceX, float varianceY, float covarianceXY) = Covariance(points, mean);
         Vector2 bestFitAxis = PrincipalAxis(varianceX, varianceY, covarianceXY);
-
-        length = ExtentAlong(points, mean, bestFitAxis);
-        if (length < minLength) return Stab;
-
-        curviness = Curviness(varianceX, varianceY, covarianceXY);
-        if (curviness > maxCurviness) return null; // a scribble, not a slash
+        if (ExtentAlong(points, mean, bestFitAxis) < minLength) return Stab;
 
         bool drawnBackwards = Vector2.Dot(points[points.Count - 1] - points[0], bestFitAxis) < 0f;
         if (drawnBackwards) bestFitAxis = -bestFitAxis;
@@ -258,15 +257,6 @@ public class PlayerAttack : MonoBehaviour, IBoostable
         return max - min;
     }
 
-    private static float Curviness(float varianceX, float varianceY, float covarianceXY)
-    {
-        float halfTrace = (varianceX + varianceY) * 0.5f;
-        float spread = Mathf.Sqrt((varianceX - varianceY) * (varianceX - varianceY) * 0.25f + covarianceXY * covarianceXY);
-        float majorVariance = halfTrace + spread;
-        float minorVariance = Mathf.Max(0f, halfTrace - spread);
-        return majorVariance > 0f ? Mathf.Sqrt(minorVariance / majorVariance) : 0f;
-    }
-
     public static Vector2 Snap(Vector2 direction)
     {
         if (direction.sqrMagnitude < 0.0001f) return Stab;
@@ -298,6 +288,40 @@ public class PlayerAttack : MonoBehaviour, IBoostable
     {
         attackHit = true;
         controller.Boost(boostAmount, level);
+        ShowFeedback(FeedbackFor(level), InFrontOfEnemy(lastHitPoint), null);
+    }
+
+    private GameObject FeedbackFor(AccuracyLevel level)
+    {
+        switch (level)
+        {
+            case AccuracyLevel.PERFECT: return perfectFeedback;
+            case AccuracyLevel.GREAT: return greatFeedback;
+            case AccuracyLevel.OKAY: return okayFeedback;
+            default: return poorFeedback;
+        }
+    }
+
+    private void ShowFeedback(GameObject feedbackPrefab, Vector3 position, Transform followTarget)
+    {
+        if (feedbackPrefab == null) return;
+        lastFeedback = Instantiate(feedbackPrefab, position, Quaternion.identity, followTarget);
+    }
+
+    // Bursts start inside the enemy's body otherwise, hidden until they fly clear of it.
+    private static Vector3 InFrontOfEnemy(Vector3 enemyCenter)
+    {
+        Camera view = Camera.main;
+        if (view == null) return enemyCenter;
+        return enemyCenter + (view.transform.position - enemyCenter).normalized * 1.2f;
+    }
+
+    // Just ahead of the player and attached to them, so a miss doesn't get left behind at speed.
+    private void ShowMissFeedback()
+    {
+        Quaternion rotation = controller.SlopeRotation;
+        Vector3 inFront = hitbox.transform.TransformPoint(hitbox.center) + rotation * new Vector3(0f, 0.5f, 4f);
+        ShowFeedback(missFeedback, inFront, transform);
     }
 
     private IEnumerator AttackRoutine(Vector2 dir)
@@ -316,7 +340,11 @@ public class PlayerAttack : MonoBehaviour, IBoostable
             yield return new WaitForFixedUpdate();
         }
 
-        if (!attackHit) controller.Slow(missPenalty);
+        if (!attackHit)
+        {
+            controller.Slow(missPenalty);
+            ShowMissFeedback();
+        }
         yield return new WaitForSeconds(cooldown);
         isAttacking = false;
     }
@@ -333,25 +361,31 @@ public class PlayerAttack : MonoBehaviour, IBoostable
         Vector3 reachCenter = hitboxCenter + forward * (reach * 0.5f) + up * (extraHeight * 0.5f);
         Vector3 reachHalfSize = hitboxHalfSize + new Vector3(extraWidth, extraHeight * 0.5f, reach * 0.5f);
 
+        float sidewaysReach = hitboxHalfSize.x + extraWidth;
+
         foreach (Collider enemyCollider in Physics.OverlapBox(reachCenter, reachHalfSize, rotation, enemyLayer))
         {
             if (enemyCollider.TryGetComponent(out IAttackable attackable))
             {
-                Vector3 accuracyPoint = AccuracyPoint(enemyCollider.bounds.center, hitboxCenter, forward, right, up);
+                // Big enemy colliders overlap from far to the side; require the enemy's centre to be in reach.
+                float sidewaysOffset = Mathf.Abs(Vector3.Dot(attackable.AimPoint - hitboxCenter, right));
+                if (sidewaysOffset > sidewaysReach) continue;
+
+                Vector3 accuracyPoint = AccuracyPoint(attackable.AimPoint, hitboxCenter, hitboxHalfSize.y, forward, right, up);
+                lastHitPoint = attackable.AimPoint;
                 attackable.Attack(dir, accuracyPoint, this);
             }
         }
     }
 
-    // Accuracy is measured from the original hitbox, so the extra reach doesn't lower it for centred hits.
-    private Vector3 AccuracyPoint(Vector3 enemyCenter, Vector3 hitboxCenter, Vector3 forward, Vector3 right, Vector3 up)
+    // Only lining up sideways counts toward accuracy: the player can't aim up or down, so any height
+    // the reach box covers is forgiven.
+    private Vector3 AccuracyPoint(Vector3 enemyCenter, Vector3 hitboxCenter, float hitboxHalfHeight, Vector3 forward, Vector3 right, Vector3 up)
     {
         Vector3 hitboxAxisAtEnemy = hitboxCenter + forward * Vector3.Dot(enemyCenter - hitboxCenter, forward);
         Vector3 offset = enemyCenter - hitboxAxisAtEnemy;
-        float sideways = Vector3.Dot(offset, right);
         float upward = Vector3.Dot(offset, up);
-        float sidewaysCovered = Mathf.Sign(sideways) * Mathf.Min(Mathf.Abs(sideways), extraWidth);
-        float upwardCovered = upward > 0f ? Mathf.Min(upward, extraHeight) : 0f;
-        return hitboxAxisAtEnemy + right * sidewaysCovered + up * upwardCovered;
+        float upwardCovered = Mathf.Clamp(upward, -hitboxHalfHeight, hitboxHalfHeight + extraHeight);
+        return hitboxAxisAtEnemy + up * upwardCovered;
     }
 }

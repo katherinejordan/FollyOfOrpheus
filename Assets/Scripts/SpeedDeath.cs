@@ -17,6 +17,7 @@ public class SpeedDeath : MonoBehaviour
     [SerializeField] private SoundData deathSound;
     [SerializeField] private bool restartOnDeath = true;
     [SerializeField] private float restartDelay = 2f;
+    [SerializeField] private GameObject deathPanel;
 
     public event UnityAction PlayerDied = delegate { };
 
@@ -28,6 +29,7 @@ public class SpeedDeath : MonoBehaviour
 
     private void Awake()
     {
+        if (deathPanel) deathPanel.SetActive(false);
         player = GetComponent<PlayerController>();
         rb = GetComponent<Rigidbody>();
         animator = GetComponent<Animator>();
@@ -71,6 +73,7 @@ public class SpeedDeath : MonoBehaviour
 
         animator.SetBool("IsRunning", false);
         if (deathSound != null) AudioManager.Instance?.Play(deathSound);
+        if (deathPanel) deathPanel.SetActive(true);
         PlayerDied.Invoke();
         Debug.Log("Player died: too slow");
         if (restartOnDeath) StartCoroutine(DeathCoroutine());

@@ -10,6 +10,7 @@ public interface IAttackable
     /// <param name="dir">The Direction of the attack</param>
     /// <param name="pos">Where the Attack Lands</param>
     void Attack(Vector2 dir, Vector3 pos, IBoostable boostable);
+    Vector3 AimPoint { get; }
 }
 
 public enum AttackDirection
