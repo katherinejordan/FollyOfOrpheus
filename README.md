@@ -9,7 +9,7 @@ Keep up your speed, and eventually you will be able to escape this place.
 
 ## About
 Completed in about 3 days for Northeastern University's Jam-O-Lantern 2026.
-The prompt was: past the point of no return
+The prompt was: past the point of no return.
 
 The original jam submission is tagged [`jam-submission`](../../tree/jam-submission).
 The later commits are mostly refactoring and polishing the implementation.
